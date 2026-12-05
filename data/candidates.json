@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T15:26:32Z",
+  "last_updated": "2026-12-05T23:26:29Z",
   "candidates": [
     {
       "candidate_id": "",
@@ -8,12 +8,28 @@
       "state": "DC",
       "office": "H",
       "district": "",
-      "total": 1800000.0,
+      "total": 2700000.0,
       "recipient_id": "C00844530",
       "pacs": [
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 1800000.0
+          "amount": 2700000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "",
+      "name": "Women Vote",
+      "party": "",
+      "state": "DC",
+      "office": "H",
+      "district": "",
+      "total": 1950000.0,
+      "recipient_id": "C00473918",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 1950000.0
         }
       ]
     },
@@ -44,12 +60,12 @@
       "state": "ME",
       "office": "S",
       "district": "00",
-      "total": 1413043.93,
+      "total": 1261295.93,
       "recipient_id": "C00314575",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 796384.78
+          "amount": 644636.78
         },
         {
           "name": "NORPAC",
@@ -58,22 +74,6 @@
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 258132.15
-        }
-      ]
-    },
-    {
-      "candidate_id": "",
-      "name": "Women Vote",
-      "party": "",
-      "state": "DC",
-      "office": "H",
-      "district": "",
-      "total": 1300000.0,
-      "recipient_id": "C00473918",
-      "pacs": [
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 1300000.0
         }
       ]
     },
@@ -100,16 +100,20 @@
       "state": "FL",
       "office": "H",
       "district": "25",
-      "total": 1164978.06,
+      "total": 1082432.06,
       "recipient_id": "C00807628",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 1099484.06
+          "amount": 1011938.06
         },
         {
           "name": "Sun PAC (SUNPAC)",
           "amount": 30000.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 15000.0
         },
         {
           "name": "Citizens Organized PAC",
@@ -118,10 +122,6 @@
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
           "amount": 10494.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 10000.0
         }
       ]
     },
@@ -334,13 +334,29 @@
       ]
     },
     {
+      "candidate_id": "",
+      "name": "United For Progress",
+      "party": "",
+      "state": "NY",
+      "office": "H",
+      "district": "",
+      "total": 600000.0,
+      "recipient_id": "C00945618",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 600000.0
+        }
+      ]
+    },
+    {
       "candidate_id": "S6NC00407",
       "name": "Roy Cooper",
       "party": "DEM",
       "state": "NC",
       "office": "S",
       "district": "00",
-      "total": 594081.22,
+      "total": 599081.22,
       "recipient_id": "C00913566",
       "pacs": [
         {
@@ -353,7 +369,7 @@
         },
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 10000.0
+          "amount": 15000.0
         }
       ]
     },
@@ -370,34 +386,6 @@
         {
           "name": "JStreetPAC",
           "amount": 569250.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "S6OH00304",
-      "name": "Jon Husted",
-      "party": "REP",
-      "state": "OH",
-      "office": "S",
-      "district": "00",
-      "total": 562154.76,
-      "recipient_id": "C00896019",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 360201.81
-        },
-        {
-          "name": "NORPAC",
-          "amount": 96000.0
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 90952.95
-        },
-        {
-          "name": "Sun PAC (SUNPAC)",
-          "amount": 15000.0
         }
       ]
     },
@@ -422,6 +410,34 @@
       ]
     },
     {
+      "candidate_id": "S6OH00304",
+      "name": "Jon Husted",
+      "party": "REP",
+      "state": "OH",
+      "office": "S",
+      "district": "00",
+      "total": 515154.76,
+      "recipient_id": "C00896019",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 313201.81
+        },
+        {
+          "name": "NORPAC",
+          "amount": 96000.0
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 90952.95
+        },
+        {
+          "name": "Sun PAC (SUNPAC)",
+          "amount": 15000.0
+        }
+      ]
+    },
+    {
       "candidate_id": "",
       "name": "Cooper Victory Fund",
       "party": "",
@@ -438,12 +454,12 @@
       ]
     },
     {
-      "candidate_id": "H2WI03130",
-      "name": "Rebecca Cooke",
-      "party": "DEM",
+      "candidate_id": "",
+      "name": "Cooke For Congress",
+      "party": "",
       "state": "WI",
       "office": "H",
-      "district": "03",
+      "district": "",
       "total": 498424.47,
       "recipient_id": "C00844993",
       "pacs": [
@@ -458,61 +474,13 @@
       ]
     },
     {
-      "candidate_id": "S8ID00092",
-      "name": "James E Mr. Risch",
-      "party": "UNK",
-      "state": "ID",
-      "office": "S",
-      "district": "00",
-      "total": 492019.79,
-      "recipient_id": "C00440362",
-      "pacs": [
-        {
-          "name": "NORPAC",
-          "amount": 352650.0
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 124346.78
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 15023.01
-        }
-      ]
-    },
-    {
-      "candidate_id": "S4AK00214",
-      "name": "Dan Sullivan",
-      "party": "REP",
-      "state": "AK",
-      "office": "S",
-      "district": "00",
-      "total": 480645.81,
-      "recipient_id": "C00570994",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 328695.81
-        },
-        {
-          "name": "NORPAC",
-          "amount": 121950.0
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 30000.0
-        }
-      ]
-    },
-    {
       "candidate_id": "H6FL06258",
       "name": "Randy Fine",
       "party": "REP",
       "state": "FL",
       "office": "H",
       "district": "06",
-      "total": 477392.43,
+      "total": 470392.43,
       "recipient_id": "C00893271",
       "pacs": [
         {
@@ -524,16 +492,40 @@
           "amount": 158880.0
         },
         {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 29346.78
-        },
-        {
           "name": "Florida Congressional Committee / US Israel PAC",
           "amount": 22500.0
         },
         {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 22346.78
+        },
+        {
           "name": "Sun PAC (SUNPAC)",
           "amount": 9000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "S8ID00092",
+      "name": "James E Mr. Risch",
+      "party": "UNK",
+      "state": "ID",
+      "office": "S",
+      "district": "00",
+      "total": 469269.79,
+      "recipient_id": "C00440362",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 352650.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 101596.78
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 15023.01
         }
       ]
     },
@@ -614,6 +606,26 @@
       ]
     },
     {
+      "candidate_id": "",
+      "name": "New Yorkers Fighting Back (Nyfb)",
+      "party": "",
+      "state": "DC",
+      "office": "H",
+      "district": "",
+      "total": 439500.0,
+      "recipient_id": "C00932897",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 300000.0
+        },
+        {
+          "name": "NORPAC",
+          "amount": 139500.0
+        }
+      ]
+    },
+    {
       "candidate_id": "H4CA45170",
       "name": "Derek Tran",
       "party": "DEM",
@@ -634,18 +646,90 @@
       ]
     },
     {
+      "candidate_id": "S4AK00214",
+      "name": "Dan Sullivan",
+      "party": "REP",
+      "state": "AK",
+      "office": "S",
+      "district": "00",
+      "total": 424362.81,
+      "recipient_id": "C00570994",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 272412.81
+        },
+        {
+          "name": "NORPAC",
+          "amount": 121950.0
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 30000.0
+        }
+      ]
+    },
+    {
       "candidate_id": "",
-      "name": "United For Progress",
+      "name": "Edw Action Fund",
       "party": "",
-      "state": "NY",
+      "state": "DC",
       "office": "H",
       "district": "",
-      "total": 400000.0,
-      "recipient_id": "C00945618",
+      "total": 413250.0,
+      "recipient_id": "C00863472",
       "pacs": [
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 400000.0
+          "amount": 413250.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6NY17171",
+      "name": "Cait Conley",
+      "party": "DEM",
+      "state": "NY",
+      "office": "H",
+      "district": "17",
+      "total": 366091.5,
+      "recipient_id": "C00900431",
+      "pacs": [
+        {
+          "name": "JStreetPAC",
+          "amount": 348215.49
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 10376.01
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 7500.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6PA08293",
+      "name": "Paige Cognetti",
+      "party": "DEM",
+      "state": "PA",
+      "office": "H",
+      "district": "08",
+      "total": 366044.13,
+      "recipient_id": "C00918151",
+      "pacs": [
+        {
+          "name": "JStreetPAC",
+          "amount": 354768.12
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 7500.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 3776.01
         }
       ]
     },
@@ -666,82 +750,6 @@
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
           "amount": 12342.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6NY17171",
-      "name": "Cait Conley",
-      "party": "DEM",
-      "state": "NY",
-      "office": "H",
-      "district": "17",
-      "total": 363591.5,
-      "recipient_id": "C00900431",
-      "pacs": [
-        {
-          "name": "JStreetPAC",
-          "amount": 348215.49
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 10376.01
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 5000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6PA08293",
-      "name": "Paige Cognetti",
-      "party": "DEM",
-      "state": "PA",
-      "office": "H",
-      "district": "08",
-      "total": 363544.13,
-      "recipient_id": "C00918151",
-      "pacs": [
-        {
-          "name": "JStreetPAC",
-          "amount": 354768.12
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 5000.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 3776.01
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2MI07123",
-      "name": "Thomas More Barrett",
-      "party": "REP",
-      "state": "MI",
-      "office": "H",
-      "district": "07",
-      "total": 361580.18,
-      "recipient_id": "C00793976",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 290096.78
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 44483.4
-        },
-        {
-          "name": "Sun PAC (SUNPAC)",
-          "amount": 15000.0
-        },
-        {
-          "name": "Florida Congressional Committee / US Israel PAC",
-          "amount": 12000.0
         }
       ]
     },
@@ -778,26 +786,6 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "New Yorkers Fighting Back (Nyfb)",
-      "party": "",
-      "state": "DC",
-      "office": "H",
-      "district": "",
-      "total": 339500.0,
-      "recipient_id": "C00932897",
-      "pacs": [
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 200000.0
-        },
-        {
-          "name": "NORPAC",
-          "amount": 139500.0
-        }
-      ]
-    },
-    {
       "candidate_id": "H6IA03268",
       "name": "Sarah Trone Garriott",
       "party": "DEM",
@@ -818,82 +806,30 @@
       ]
     },
     {
-      "candidate_id": "S6FL00640",
-      "name": "Ashley Moody",
-      "party": "REP",
-      "state": "FL",
-      "office": "S",
-      "district": "00",
-      "total": 332925.49,
-      "recipient_id": "C00895763",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 301996.81
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 30928.68
-        }
-      ]
-    },
-    {
-      "candidate_id": "H4MI07103",
-      "name": "Timothy L Rep Walberg",
+      "candidate_id": "H2MI07123",
+      "name": "Thomas More Barrett",
       "party": "REP",
       "state": "MI",
       "office": "H",
-      "district": "05",
-      "total": 328396.81,
-      "recipient_id": "C00390724",
+      "district": "07",
+      "total": 326080.18,
+      "recipient_id": "C00793976",
       "pacs": [
         {
-          "name": "NORPAC",
-          "amount": 240300.0
-        },
-        {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 52096.81
+          "amount": 254596.78
         },
         {
           "name": "Republican Jewish Coalition PAC",
-          "amount": 21000.0
+          "amount": 44483.4
         },
         {
-          "name": "Maryland Assoc. for Concerned Citizens",
+          "name": "Sun PAC (SUNPAC)",
           "amount": 15000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2NY04244",
-      "name": "Laura Gillen",
-      "party": "DEM",
-      "state": "NY",
-      "office": "H",
-      "district": "04",
-      "total": 322292.06,
-      "recipient_id": "C00840165",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 223242.06
         },
         {
-          "name": "NORPAC",
-          "amount": 86250.0
-        },
-        {
-          "name": "Maryland Assoc. for Concerned Citizens",
-          "amount": 6000.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 4800.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
+          "name": "Florida Congressional Committee / US Israel PAC",
+          "amount": 12000.0
         }
       ]
     },
@@ -910,6 +846,34 @@
         {
           "name": "JStreetPAC",
           "amount": 318378.96
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4MI07103",
+      "name": "Timothy L Rep Walberg",
+      "party": "REP",
+      "state": "MI",
+      "office": "H",
+      "district": "05",
+      "total": 316396.81,
+      "recipient_id": "C00390724",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 240300.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 40096.81
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 21000.0
+        },
+        {
+          "name": "Maryland Assoc. for Concerned Citizens",
+          "amount": 15000.0
         }
       ]
     },
@@ -940,7 +904,7 @@
       "state": "NY",
       "office": "H",
       "district": "15",
-      "total": 315348.6,
+      "total": 315322.6,
       "recipient_id": "C00699744",
       "pacs": [
         {
@@ -957,7 +921,7 @@
         },
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 1590.06
+          "amount": 1564.06
         }
       ]
     },
@@ -968,7 +932,7 @@
       "state": "OH",
       "office": "H",
       "district": "13",
-      "total": 306371.54,
+      "total": 305288.21,
       "recipient_id": "C00801274",
       "pacs": [
         {
@@ -976,12 +940,12 @@
           "amount": 262259.49
         },
         {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 16762.05
-        },
-        {
           "name": "Citizens Organized PAC",
           "amount": 15000.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 14678.72
         },
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
@@ -989,27 +953,39 @@
         },
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
+          "amount": 3000.0
         }
       ]
     },
     {
-      "candidate_id": "H2CA20094",
-      "name": "David Valadao",
-      "party": "REP",
-      "state": "CA",
+      "candidate_id": "H2NY04244",
+      "name": "Laura Gillen",
+      "party": "DEM",
+      "state": "NY",
       "office": "H",
-      "district": "22",
-      "total": 301419.97,
-      "recipient_id": "C00499392",
+      "district": "04",
+      "total": 293532.06,
+      "recipient_id": "C00840165",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 276121.81
+          "amount": 193482.06
         },
         {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 25298.16
+          "name": "NORPAC",
+          "amount": 86250.0
+        },
+        {
+          "name": "Maryland Assoc. for Concerned Citizens",
+          "amount": 6000.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 4800.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
         }
       ]
     },
@@ -1020,7 +996,7 @@
       "state": "CA",
       "office": "H",
       "district": "48",
-      "total": 285508.97,
+      "total": 288008.97,
       "recipient_id": "C00918391",
       "pacs": [
         {
@@ -1033,7 +1009,7 @@
         },
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 5000.0
+          "amount": 7500.0
         }
       ]
     },
@@ -1082,50 +1058,22 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "Edw Action Fund",
-      "party": "",
-      "state": "DC",
-      "office": "H",
-      "district": "",
-      "total": 275500.0,
-      "recipient_id": "C00863472",
+      "candidate_id": "S6FL00640",
+      "name": "Ashley Moody",
+      "party": "REP",
+      "state": "FL",
+      "office": "S",
+      "district": "00",
+      "total": 280025.49,
+      "recipient_id": "C00895763",
       "pacs": [
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 275500.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2WA03217",
-      "name": "Marie Gluesenkamp Perez",
-      "party": "DEM",
-      "state": "WA",
-      "office": "H",
-      "district": "03",
-      "total": 274412.06,
-      "recipient_id": "C00806174",
-      "pacs": [
-        {
-          "name": "NORPAC",
-          "amount": 126714.0
-        },
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 112198.06
+          "amount": 249096.81
         },
         {
-          "name": "Citizens Organized PAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 13500.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 7000.0
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 30928.68
         }
       ]
     },
@@ -1146,6 +1094,58 @@
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
           "amount": 7500.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2CA20094",
+      "name": "David Valadao",
+      "party": "REP",
+      "state": "CA",
+      "office": "H",
+      "district": "22",
+      "total": 267319.97,
+      "recipient_id": "C00499392",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 242021.81
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 25298.16
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2WA03217",
+      "name": "Marie Gluesenkamp Perez",
+      "party": "DEM",
+      "state": "WA",
+      "office": "H",
+      "district": "03",
+      "total": 263310.06,
+      "recipient_id": "C00806174",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 126714.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 97596.06
+        },
+        {
+          "name": "Citizens Organized PAC",
+          "amount": 15000.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 13500.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 10500.0
         }
       ]
     },
@@ -1198,6 +1198,34 @@
       ]
     },
     {
+      "candidate_id": "S6MI00426",
+      "name": "Haley Stevens",
+      "party": "DEM",
+      "state": "MI",
+      "office": "S",
+      "district": "00",
+      "total": 245196.96,
+      "recipient_id": "C00903039",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 175470.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 39726.96
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 15000.0
+        },
+        {
+          "name": "To Protect Our Heritage PAC",
+          "amount": 15000.0
+        }
+      ]
+    },
+    {
       "candidate_id": "",
       "name": "Collins Victory Committee",
       "party": "",
@@ -1210,34 +1238,6 @@
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 241818.96
-        }
-      ]
-    },
-    {
-      "candidate_id": "S6MI00426",
-      "name": "Haley Stevens",
-      "party": "DEM",
-      "state": "MI",
-      "office": "S",
-      "district": "00",
-      "total": 240196.96,
-      "recipient_id": "C00903039",
-      "pacs": [
-        {
-          "name": "NORPAC",
-          "amount": 175470.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 39726.96
-        },
-        {
-          "name": "To Protect Our Heritage PAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 10000.0
         }
       ]
     },
@@ -1306,61 +1306,13 @@
       ]
     },
     {
-      "candidate_id": "S4SD00049",
-      "name": "Mike Rounds",
-      "party": "REP",
-      "state": "SD",
-      "office": "S",
-      "district": "00",
-      "total": 233015.27,
-      "recipient_id": "C00532465",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 154346.78
-        },
-        {
-          "name": "NORPAC",
-          "amount": 78600.0
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 68.49
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6FL11126",
-      "name": "Kathy Castor",
-      "party": "DEM",
-      "state": "FL",
-      "office": "H",
-      "district": "14",
-      "total": 232532.03,
-      "recipient_id": "C00410761",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 207532.03
-        },
-        {
-          "name": "Sun PAC (SUNPAC)",
-          "amount": 15000.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 10000.0
-        }
-      ]
-    },
-    {
       "candidate_id": "H6TX15246",
       "name": "Bobby Pulido",
       "party": "DEM",
       "state": "TX",
       "office": "H",
       "district": "15",
-      "total": 231241.49,
+      "total": 233741.49,
       "recipient_id": "C00919985",
       "pacs": [
         {
@@ -1373,7 +1325,7 @@
         },
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 5000.0
+          "amount": 7500.0
         }
       ]
     },
@@ -1402,6 +1354,22 @@
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
           "amount": 12.03
+        }
+      ]
+    },
+    {
+      "candidate_id": "",
+      "name": "Bda Pac",
+      "party": "",
+      "state": "DC",
+      "office": "H",
+      "district": "",
+      "total": 225000.0,
+      "recipient_id": "C00908707",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 225000.0
         }
       ]
     },
@@ -1440,7 +1408,7 @@
       "state": "FL",
       "office": "H",
       "district": "21",
-      "total": 221410.05,
+      "total": 215410.05,
       "recipient_id": "C00632257",
       "pacs": [
         {
@@ -1449,7 +1417,7 @@
         },
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 38646.78
+          "amount": 32646.78
         },
         {
           "name": "Republican Jewish Coalition PAC",
@@ -1492,7 +1460,7 @@
       "state": "NY",
       "office": "H",
       "district": "10",
-      "total": 212630.45,
+      "total": 213630.45,
       "recipient_id": "C00816660",
       "pacs": [
         {
@@ -1513,7 +1481,7 @@
         },
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
+          "amount": 3000.0
         }
       ]
     },
@@ -1570,50 +1538,6 @@
       ]
     },
     {
-      "candidate_id": "H2IL10068",
-      "name": "Bradley S. Schneider",
-      "party": "DEM",
-      "state": "IL",
-      "office": "H",
-      "district": "10",
-      "total": 202487.06,
-      "recipient_id": "C00495952",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 89462.06
-        },
-        {
-          "name": "NORPAC",
-          "amount": 69750.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 43275.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H0MI03316",
-      "name": "Hillary Scholten",
-      "party": "DEM",
-      "state": "MI",
-      "office": "H",
-      "district": "03",
-      "total": 201942.05,
-      "recipient_id": "C00711317",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 163827.05
-        },
-        {
-          "name": "JStreetPAC",
-          "amount": 38115.0
-        }
-      ]
-    },
-    {
       "candidate_id": "",
       "name": "Ashley Hinson Victory Committee",
       "party": "",
@@ -1634,22 +1558,50 @@
       ]
     },
     {
-      "candidate_id": "H8VA01147",
-      "name": "Robert J. Mr. Wittman",
-      "party": "REP",
-      "state": "VA",
+      "candidate_id": "H2IL10068",
+      "name": "Bradley S. Schneider",
+      "party": "DEM",
+      "state": "IL",
       "office": "H",
-      "district": "01",
-      "total": 198976.81,
-      "recipient_id": "C00441014",
+      "district": "10",
+      "total": 198737.06,
+      "recipient_id": "C00495952",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 182146.81
+          "amount": 85712.06
         },
         {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 16830.0
+          "name": "NORPAC",
+          "amount": 69750.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 43275.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6FL11126",
+      "name": "Kathy Castor",
+      "party": "DEM",
+      "state": "FL",
+      "office": "H",
+      "district": "14",
+      "total": 197304.03,
+      "recipient_id": "C00410761",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 167304.03
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 15000.0
+        },
+        {
+          "name": "Sun PAC (SUNPAC)",
+          "amount": 15000.0
         }
       ]
     },
@@ -1730,30 +1682,6 @@
       ]
     },
     {
-      "candidate_id": "H0NJ07261",
-      "name": "Thomas H. Jr. Kean",
-      "party": "REP",
-      "state": "NJ",
-      "office": "H",
-      "district": "07",
-      "total": 192520.71,
-      "recipient_id": "C00703058",
-      "pacs": [
-        {
-          "name": "NORPAC",
-          "amount": 76620.0
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 68100.81
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 47799.9
-        }
-      ]
-    },
-    {
       "candidate_id": "H6VA01299",
       "name": "Shannon Leigh Taylor",
       "party": "DEM",
@@ -1786,6 +1714,94 @@
         {
           "name": "JStreetPAC",
           "amount": 191166.99
+        }
+      ]
+    },
+    {
+      "candidate_id": "S4SD00049",
+      "name": "Mike Rounds",
+      "party": "REP",
+      "state": "SD",
+      "office": "S",
+      "district": "00",
+      "total": 189265.27,
+      "recipient_id": "C00532465",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 110596.78
+        },
+        {
+          "name": "NORPAC",
+          "amount": 78600.0
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 68.49
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0NJ07261",
+      "name": "Thomas H. Jr. Kean",
+      "party": "REP",
+      "state": "NJ",
+      "office": "H",
+      "district": "07",
+      "total": 187020.71,
+      "recipient_id": "C00703058",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 76620.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 62600.81
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 47799.9
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0MI03316",
+      "name": "Hillary Scholten",
+      "party": "DEM",
+      "state": "MI",
+      "office": "H",
+      "district": "03",
+      "total": 185919.72,
+      "recipient_id": "C00711317",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 147804.72
+        },
+        {
+          "name": "JStreetPAC",
+          "amount": 38115.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H8VA01147",
+      "name": "Robert J. Mr. Wittman",
+      "party": "REP",
+      "state": "VA",
+      "office": "H",
+      "district": "01",
+      "total": 185426.81,
+      "recipient_id": "C00441014",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 168596.81
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 16830.0
         }
       ]
     },
@@ -1870,12 +1886,12 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "Sullivan Victory",
-      "party": "",
-      "state": "VA",
-      "office": "H",
-      "district": "",
+      "candidate_id": "S4AK00214",
+      "name": "Dan Sullivan",
+      "party": "REP",
+      "state": "AK",
+      "office": "S",
+      "district": "00",
       "total": 176442.33,
       "recipient_id": "C00609255",
       "pacs": [
@@ -1886,94 +1902,6 @@
         {
           "name": "NORPAC",
           "amount": 15000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6NJ05171",
-      "name": "Josh Gottheimer",
-      "party": "DEM",
-      "state": "NJ",
-      "office": "H",
-      "district": "05",
-      "total": 174612.03,
-      "recipient_id": "C00573949",
-      "pacs": [
-        {
-          "name": "NORPAC",
-          "amount": 84720.0
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 62892.03
-        },
-        {
-          "name": "Florida Congressional Committee / US Israel PAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "Maryland Assoc. for Concerned Citizens",
-          "amount": 9000.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 3000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2IL13153",
-      "name": "Nikki Budzinski",
-      "party": "DEM",
-      "state": "IL",
-      "office": "H",
-      "district": "13",
-      "total": 173722.06,
-      "recipient_id": "C00787812",
-      "pacs": [
-        {
-          "name": "JStreetPAC",
-          "amount": 81330.0
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 47512.06
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 44880.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2NY17162",
-      "name": "Michael Vincent Lawler",
-      "party": "REP",
-      "state": "NY",
-      "office": "H",
-      "district": "17",
-      "total": 170231.78,
-      "recipient_id": "C00815415",
-      "pacs": [
-        {
-          "name": "NORPAC",
-          "amount": 82800.0
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 46931.78
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 22500.0
-        },
-        {
-          "name": "To Protect Our Heritage PAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "CityPAC",
-          "amount": 3000.0
         }
       ]
     },
@@ -1994,13 +1922,101 @@
       ]
     },
     {
+      "candidate_id": "H6NJ05171",
+      "name": "Josh Gottheimer",
+      "party": "DEM",
+      "state": "NJ",
+      "office": "H",
+      "district": "05",
+      "total": 168102.03,
+      "recipient_id": "C00573949",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 84720.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 56382.03
+        },
+        {
+          "name": "Florida Congressional Committee / US Israel PAC",
+          "amount": 15000.0
+        },
+        {
+          "name": "Maryland Assoc. for Concerned Citizens",
+          "amount": 9000.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2NY17162",
+      "name": "Michael Vincent Lawler",
+      "party": "REP",
+      "state": "NY",
+      "office": "H",
+      "district": "17",
+      "total": 166871.78,
+      "recipient_id": "C00815415",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 82800.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 43571.78
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 22500.0
+        },
+        {
+          "name": "To Protect Our Heritage PAC",
+          "amount": 15000.0
+        },
+        {
+          "name": "CityPAC",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2IL13153",
+      "name": "Nikki Budzinski",
+      "party": "DEM",
+      "state": "IL",
+      "office": "H",
+      "district": "13",
+      "total": 165722.06,
+      "recipient_id": "C00787812",
+      "pacs": [
+        {
+          "name": "JStreetPAC",
+          "amount": 81330.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 44880.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 39512.06
+        }
+      ]
+    },
+    {
       "candidate_id": "H2AR04083",
       "name": "Thomas Cotton",
       "party": "REP",
       "state": "AR",
       "office": "H",
       "district": "04",
-      "total": 164926.81,
+      "total": 163926.81,
       "recipient_id": "C00499988",
       "pacs": [
         {
@@ -2012,52 +2028,12 @@
           "amount": 15000.0
         },
         {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 6196.81
-        },
-        {
           "name": "Sun PAC (SUNPAC)",
           "amount": 6000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H4FL20023",
-      "name": "Debbie Wasserman Schultz",
-      "party": "DEM",
-      "state": "FL",
-      "office": "H",
-      "district": "20",
-      "total": 164347.06,
-      "recipient_id": "C00385773",
-      "pacs": [
+        },
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 82332.06
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 21015.0
-        },
-        {
-          "name": "NORPAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "Citizens Organized PAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "Maryland Assoc. for Concerned Citizens",
-          "amount": 15000.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 10000.0
-        },
-        {
-          "name": "Sun PAC (SUNPAC)",
-          "amount": 6000.0
+          "amount": 5196.81
         }
       ]
     },
@@ -2068,7 +2044,7 @@
       "state": "IL",
       "office": "H",
       "district": "",
-      "total": 162942.06,
+      "total": 162442.06,
       "recipient_id": "C00793935",
       "pacs": [
         {
@@ -2081,47 +2057,7 @@
         },
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 3012.06
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2AZ02360",
-      "name": "Juan Ciscomani",
-      "party": "REP",
-      "state": "AZ",
-      "office": "H",
-      "district": "06",
-      "total": 160032.96,
-      "recipient_id": "C00786194",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 129096.78
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 30936.18
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2TX23082",
-      "name": "Henry R. Cuellar",
-      "party": "DEM",
-      "state": "TX",
-      "office": "H",
-      "district": "28",
-      "total": 156612.03,
-      "recipient_id": "C00371302",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 154612.03
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
+          "amount": 2512.06
         }
       ]
     },
@@ -2132,7 +2068,7 @@
       "state": "MN",
       "office": "S",
       "district": "00",
-      "total": 156083.02,
+      "total": 161083.02,
       "recipient_id": "C00903690",
       "pacs": [
         {
@@ -2145,35 +2081,7 @@
         },
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 10000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2NC02287",
-      "name": "Don Davis",
-      "party": "DEM",
-      "state": "NC",
-      "office": "H",
-      "district": "01",
-      "total": 155252.06,
-      "recipient_id": "C00795211",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 127212.06
-        },
-        {
-          "name": "Sun PAC (SUNPAC)",
           "amount": 15000.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 11040.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
         }
       ]
     },
@@ -2184,7 +2092,7 @@
       "state": "PA",
       "office": "H",
       "district": "01",
-      "total": 151862.94,
+      "total": 151612.94,
       "recipient_id": "C00607416",
       "pacs": [
         {
@@ -2193,51 +2101,11 @@
         },
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 36846.78
+          "amount": 36596.78
         },
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 34166.16
-        }
-      ]
-    },
-    {
-      "candidate_id": "",
-      "name": "Bda Pac",
-      "party": "",
-      "state": "DC",
-      "office": "H",
-      "district": "",
-      "total": 150000.0,
-      "recipient_id": "C00908707",
-      "pacs": [
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 150000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6KS01179",
-      "name": "Roger W Marshall",
-      "party": "REP",
-      "state": "KS",
-      "office": "S",
-      "district": "00",
-      "total": 145921.81,
-      "recipient_id": "C00576173",
-      "pacs": [
-        {
-          "name": "NORPAC",
-          "amount": 73500.0
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 57421.81
-        },
-        {
-          "name": "Maryland Assoc. for Concerned Citizens",
-          "amount": 15000.0
         }
       ]
     },
@@ -2248,7 +2116,7 @@
       "state": "FL",
       "office": "H",
       "district": "09",
-      "total": 145230.04,
+      "total": 149730.04,
       "recipient_id": "C00581074",
       "pacs": [
         {
@@ -2265,11 +2133,103 @@
         },
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 9000.0
+          "amount": 13500.0
         },
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
           "amount": 5167.98
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4FL20023",
+      "name": "Debbie Wasserman Schultz",
+      "party": "DEM",
+      "state": "FL",
+      "office": "H",
+      "district": "20",
+      "total": 148837.06,
+      "recipient_id": "C00385773",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 61822.06
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 21015.0
+        },
+        {
+          "name": "NORPAC",
+          "amount": 15000.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 15000.0
+        },
+        {
+          "name": "Citizens Organized PAC",
+          "amount": 15000.0
+        },
+        {
+          "name": "Maryland Assoc. for Concerned Citizens",
+          "amount": 15000.0
+        },
+        {
+          "name": "Sun PAC (SUNPAC)",
+          "amount": 6000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6KS01179",
+      "name": "Roger W Marshall",
+      "party": "REP",
+      "state": "KS",
+      "office": "S",
+      "district": "00",
+      "total": 145671.81,
+      "recipient_id": "C00576173",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 73500.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 57171.81
+        },
+        {
+          "name": "Maryland Assoc. for Concerned Citizens",
+          "amount": 15000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2NC02287",
+      "name": "Don Davis",
+      "party": "DEM",
+      "state": "NC",
+      "office": "H",
+      "district": "01",
+      "total": 145352.06,
+      "recipient_id": "C00795211",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 116312.06
+        },
+        {
+          "name": "Sun PAC (SUNPAC)",
+          "amount": 15000.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 11040.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
         }
       ]
     },
@@ -2280,12 +2240,12 @@
       "state": "OK",
       "office": "S",
       "district": "00",
-      "total": 143749.99,
+      "total": 143666.66,
       "recipient_id": "C00943142",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 143749.99
+          "amount": 143666.66
         }
       ]
     },
@@ -2310,6 +2270,26 @@
       ]
     },
     {
+      "candidate_id": "H2TX23082",
+      "name": "Henry R. Cuellar",
+      "party": "DEM",
+      "state": "TX",
+      "office": "H",
+      "district": "28",
+      "total": 141012.03,
+      "recipient_id": "C00371302",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 138012.03
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
       "candidate_id": "",
       "name": "Kean Victory Fund",
       "party": "",
@@ -2326,12 +2306,12 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "Scott Wiener For Congress",
-      "party": "",
+      "candidate_id": "H8CA11116",
+      "name": "Scott Wiener",
+      "party": "DEM",
       "state": "CA",
       "office": "H",
-      "district": "",
+      "district": "11",
       "total": 140603.49,
       "recipient_id": "C00909283",
       "pacs": [
@@ -2366,6 +2346,34 @@
       ]
     },
     {
+      "candidate_id": "H8NH01210",
+      "name": "Chris Pappas",
+      "party": "DEM",
+      "state": "NH",
+      "office": "H",
+      "district": "01",
+      "total": 139923.87,
+      "recipient_id": "C00660464",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 69000.0
+        },
+        {
+          "name": "JStreetPAC",
+          "amount": 39723.87
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 16200.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 15000.0
+        }
+      ]
+    },
+    {
       "candidate_id": "H8CA10126",
       "name": "Josh Harder",
       "party": "DEM",
@@ -2386,30 +2394,22 @@
       ]
     },
     {
-      "candidate_id": "H8NH01210",
-      "name": "Chris Pappas",
-      "party": "DEM",
-      "state": "NH",
+      "candidate_id": "H2AZ02360",
+      "name": "Juan Ciscomani",
+      "party": "REP",
+      "state": "AZ",
       "office": "H",
-      "district": "01",
-      "total": 134923.87,
-      "recipient_id": "C00660464",
+      "district": "06",
+      "total": 136532.96,
+      "recipient_id": "C00786194",
       "pacs": [
         {
-          "name": "NORPAC",
-          "amount": 69000.0
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 105596.78
         },
         {
-          "name": "JStreetPAC",
-          "amount": 39723.87
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 16200.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 10000.0
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 30936.18
         }
       ]
     },
@@ -2638,26 +2638,6 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "Friends For Gregory Meeks",
-      "party": "",
-      "state": "NY",
-      "office": "H",
-      "district": "",
-      "total": 123144.51,
-      "recipient_id": "C00430991",
-      "pacs": [
-        {
-          "name": "JStreetPAC",
-          "amount": 98352.45
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 24792.06
-        }
-      ]
-    },
-    {
       "candidate_id": "H6NJ11245",
       "name": "Tom Malinowski",
       "party": "DEM",
@@ -2674,12 +2654,12 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "Virginia Foxx For Congress",
-      "party": "",
+      "candidate_id": "H4NC05146",
+      "name": "Virginia Ann Foxx",
+      "party": "REP",
       "state": "NC",
       "office": "H",
-      "district": "",
+      "district": "05",
       "total": 122241.82,
       "recipient_id": "C00386748",
       "pacs": [
@@ -2698,18 +2678,22 @@
       ]
     },
     {
-      "candidate_id": "H2CA50026",
-      "name": "Juan C. Vargas",
-      "party": "DEM",
-      "state": "CA",
-      "office": "H",
-      "district": "52",
-      "total": 117615.06,
-      "recipient_id": "C00497321",
+      "candidate_id": "",
+      "name": "Friends For Gregory Meeks",
+      "party": "",
+      "state": "NY",
+      "office": "S",
+      "district": "",
+      "total": 120380.49,
+      "recipient_id": "C00430991",
       "pacs": [
         {
+          "name": "JStreetPAC",
+          "amount": 98352.45
+        },
+        {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 117615.06
+          "amount": 22028.04
         }
       ]
     },
@@ -2804,7 +2788,7 @@
       "state": "OH",
       "office": "H",
       "district": "07",
-      "total": 104978.31,
+      "total": 104953.31,
       "recipient_id": "C00770818",
       "pacs": [
         {
@@ -2817,31 +2801,7 @@
         },
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 3171.81
-        }
-      ]
-    },
-    {
-      "candidate_id": "S0DE00092",
-      "name": "Christopher A. Coons",
-      "party": "DEM",
-      "state": "DE",
-      "office": "S",
-      "district": "00",
-      "total": 103492.03,
-      "recipient_id": "C00475392",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 59992.03
-        },
-        {
-          "name": "JStreetPAC",
-          "amount": 37500.0
-        },
-        {
-          "name": "Maryland Assoc. for Concerned Citizens",
-          "amount": 6000.0
+          "amount": 3146.81
         }
       ]
     },
@@ -2950,33 +2910,13 @@
       ]
     },
     {
-      "candidate_id": "H2AL03032",
-      "name": "Michael Rogers",
-      "party": "REP",
-      "state": "AL",
-      "office": "H",
-      "district": "03",
-      "total": 98996.81,
-      "recipient_id": "C00367862",
-      "pacs": [
-        {
-          "name": "NORPAC",
-          "amount": 69000.0
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 29996.81
-        }
-      ]
-    },
-    {
       "candidate_id": "H8NH01186",
       "name": "Maura Corby Sullivan",
       "party": "DEM",
       "state": "NH",
       "office": "H",
       "district": "01",
-      "total": 97874.0,
+      "total": 98874.0,
       "recipient_id": "C00658724",
       "pacs": [
         {
@@ -2997,7 +2937,55 @@
         },
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4MO01134",
+      "name": "Wesley Bell",
+      "party": "DEM",
+      "state": "MO",
+      "office": "H",
+      "district": "01",
+      "total": 98749.06,
+      "recipient_id": "C00842336",
+      "pacs": [
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 80733.03
+        },
+        {
+          "name": "To Protect Our Heritage PAC",
+          "amount": 15000.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 16.03
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2AL03032",
+      "name": "Michael Rogers",
+      "party": "REP",
+      "state": "AL",
+      "office": "H",
+      "district": "03",
+      "total": 97996.81,
+      "recipient_id": "C00367862",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 69000.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 28996.81
         }
       ]
     },
@@ -3022,34 +3010,6 @@
       ]
     },
     {
-      "candidate_id": "H4MO01134",
-      "name": "Wesley Bell",
-      "party": "DEM",
-      "state": "MO",
-      "office": "H",
-      "district": "01",
-      "total": 97751.06,
-      "recipient_id": "C00842336",
-      "pacs": [
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 80733.03
-        },
-        {
-          "name": "To Protect Our Heritage PAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 18.03
-        }
-      ]
-    },
-    {
       "candidate_id": "",
       "name": "Fish Family Freedom Fund",
       "party": "",
@@ -3062,6 +3022,30 @@
         {
           "name": "JStreetPAC",
           "amount": 97500.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "S0DE00092",
+      "name": "Christopher A. Coons",
+      "party": "DEM",
+      "state": "DE",
+      "office": "S",
+      "district": "00",
+      "total": 97482.03,
+      "recipient_id": "C00475392",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 53982.03
+        },
+        {
+          "name": "JStreetPAC",
+          "amount": 37500.0
+        },
+        {
+          "name": "Maryland Assoc. for Concerned Citizens",
+          "amount": 6000.0
         }
       ]
     },
@@ -3170,6 +3154,30 @@
       ]
     },
     {
+      "candidate_id": "H6TX35095",
+      "name": "Johnny Garcia",
+      "party": "DEM",
+      "state": "TX",
+      "office": "H",
+      "district": "35",
+      "total": 91262.52,
+      "recipient_id": "C00922799",
+      "pacs": [
+        {
+          "name": "JStreetPAC",
+          "amount": 66308.49
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 17454.03
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 7500.0
+        }
+      ]
+    },
+    {
       "candidate_id": "S6NC00415",
       "name": "Michael Whatley",
       "party": "REP",
@@ -3202,94 +3210,6 @@
       ]
     },
     {
-      "candidate_id": "H6TX35095",
-      "name": "Johnny Garcia",
-      "party": "DEM",
-      "state": "TX",
-      "office": "H",
-      "district": "35",
-      "total": 88762.52,
-      "recipient_id": "C00922799",
-      "pacs": [
-        {
-          "name": "JStreetPAC",
-          "amount": 66308.49
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 17454.03
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 5000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6TX21301",
-      "name": "Mark Charles Teixeira",
-      "party": "REP",
-      "state": "TX",
-      "office": "H",
-      "district": "21",
-      "total": 87241.08,
-      "recipient_id": "C00917658",
-      "pacs": [
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 53491.08
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 33750.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H4GA03126",
-      "name": "Brian Jack",
-      "party": "REP",
-      "state": "GA",
-      "office": "H",
-      "district": "03",
-      "total": 86671.81,
-      "recipient_id": "C00872473",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 71671.81
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 15000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H0WI03175",
-      "name": "Derrick F. Mr. Van Orden",
-      "party": "REP",
-      "state": "WI",
-      "office": "H",
-      "district": "03",
-      "total": 86033.04,
-      "recipient_id": "C00742007",
-      "pacs": [
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 46861.23
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 24171.81
-        },
-        {
-          "name": "Florida Congressional Committee / US Israel PAC",
-          "amount": 15000.0
-        }
-      ]
-    },
-    {
       "candidate_id": "H8TX29052",
       "name": "Sylvia R Garcia",
       "party": "DEM",
@@ -3306,18 +3226,26 @@
       ]
     },
     {
-      "candidate_id": "H4CA35031",
-      "name": "Norma Torres",
-      "party": "DEM",
-      "state": "CA",
+      "candidate_id": "H2FL25018",
+      "name": "Mario Diaz-Balart",
+      "party": "REP",
+      "state": "FL",
       "office": "H",
-      "district": "35",
-      "total": 84762.06,
-      "recipient_id": "C00557652",
+      "district": "26",
+      "total": 85096.75,
+      "recipient_id": "C00376087",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 84762.06
+          "amount": 79096.75
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 3000.0
+        },
+        {
+          "name": "Sun PAC (SUNPAC)",
+          "amount": 3000.0
         }
       ]
     },
@@ -3406,6 +3334,22 @@
       ]
     },
     {
+      "candidate_id": "H2CA50026",
+      "name": "Juan C. Vargas",
+      "party": "DEM",
+      "state": "CA",
+      "office": "H",
+      "district": "52",
+      "total": 82714.06,
+      "recipient_id": "C00497321",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 82714.06
+        }
+      ]
+    },
+    {
       "candidate_id": "H6NY17163",
       "name": "Beth Davidson",
       "party": "DEM",
@@ -3418,6 +3362,50 @@
         {
           "name": "JStreetPAC",
           "amount": 82275.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6TX21301",
+      "name": "Mark Charles Teixeira",
+      "party": "REP",
+      "state": "TX",
+      "office": "H",
+      "district": "21",
+      "total": 82241.08,
+      "recipient_id": "C00917658",
+      "pacs": [
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 53491.08
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 28750.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0WI03175",
+      "name": "Derrick F. Mr. Van Orden",
+      "party": "REP",
+      "state": "WI",
+      "office": "H",
+      "district": "03",
+      "total": 82008.04,
+      "recipient_id": "C00742007",
+      "pacs": [
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 46861.23
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 20146.81
+        },
+        {
+          "name": "Florida Congressional Committee / US Israel PAC",
+          "amount": 15000.0
         }
       ]
     },
@@ -3454,6 +3442,58 @@
       ]
     },
     {
+      "candidate_id": "H2NJ13075",
+      "name": "Robert Menendez",
+      "party": "DEM",
+      "state": "NJ",
+      "office": "H",
+      "district": "08",
+      "total": 80672.03,
+      "recipient_id": "C00799767",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 62640.0
+        },
+        {
+          "name": "Maryland Assoc. for Concerned Citizens",
+          "amount": 15000.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 32.03
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2NY06116",
+      "name": "Grace Meng",
+      "party": "DEM",
+      "state": "NY",
+      "office": "H",
+      "district": "06",
+      "total": 80402.06,
+      "recipient_id": "C00516666",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 77340.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 62.06
+        }
+      ]
+    },
+    {
       "candidate_id": "S6SC04437",
       "name": "Darline Graham",
       "party": "REP",
@@ -3470,54 +3510,22 @@
       ]
     },
     {
-      "candidate_id": "H2IA03119",
-      "name": "Zach Nunn",
-      "party": "REP",
-      "state": "IA",
-      "office": "H",
-      "district": "03",
-      "total": 80136.96,
-      "recipient_id": "C00784389",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 31671.81
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 30465.15
-        },
-        {
-          "name": "Florida Congressional Committee / US Israel PAC",
-          "amount": 18000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2NJ13075",
-      "name": "Robert Menendez",
+      "candidate_id": "H6ME02213",
+      "name": "Joseph Baldacci",
       "party": "DEM",
-      "state": "NJ",
+      "state": "ME",
       "office": "H",
-      "district": "08",
-      "total": 79682.03,
-      "recipient_id": "C00799767",
+      "district": "02",
+      "total": 79800.0,
+      "recipient_id": "C00934000",
       "pacs": [
         {
-          "name": "NORPAC",
-          "amount": 62640.0
-        },
-        {
-          "name": "Maryland Assoc. for Concerned Citizens",
-          "amount": 15000.0
+          "name": "JStreetPAC",
+          "amount": 72300.0
         },
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 42.03
+          "amount": 7500.0
         }
       ]
     },
@@ -3562,30 +3570,6 @@
       ]
     },
     {
-      "candidate_id": "H2NY06116",
-      "name": "Grace Meng",
-      "party": "DEM",
-      "state": "NY",
-      "office": "H",
-      "district": "06",
-      "total": 79427.06,
-      "recipient_id": "C00516666",
-      "pacs": [
-        {
-          "name": "NORPAC",
-          "amount": 77340.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 87.06
-        }
-      ]
-    },
-    {
       "candidate_id": "H6FL23188",
       "name": "Scott M. Singer",
       "party": "REP",
@@ -3622,30 +3606,6 @@
       ]
     },
     {
-      "candidate_id": "H4NY26078",
-      "name": "Timothy Kennedy",
-      "party": "DEM",
-      "state": "NY",
-      "office": "H",
-      "district": "26",
-      "total": 78692.06,
-      "recipient_id": "C00856526",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 68492.06
-        },
-        {
-          "name": "Maryland Assoc. for Concerned Citizens",
-          "amount": 9000.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 1200.0
-        }
-      ]
-    },
-    {
       "candidate_id": "H0NY11078",
       "name": "Nicole Malliotakis",
       "party": "REP",
@@ -3670,54 +3630,6 @@
       ]
     },
     {
-      "candidate_id": "H6ME02213",
-      "name": "Joseph Baldacci",
-      "party": "DEM",
-      "state": "ME",
-      "office": "H",
-      "district": "02",
-      "total": 77300.0,
-      "recipient_id": "C00934000",
-      "pacs": [
-        {
-          "name": "JStreetPAC",
-          "amount": 72300.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 5000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6NV04020",
-      "name": "Susie Lee",
-      "party": "DEM",
-      "state": "NV",
-      "office": "H",
-      "district": "03",
-      "total": 76812.03,
-      "recipient_id": "C00655613",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 67312.03
-        },
-        {
-          "name": "Maryland Assoc. for Concerned Citizens",
-          "amount": 6000.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 1500.0
-        }
-      ]
-    },
-    {
       "candidate_id": "H8PA04116",
       "name": "Madeleine Dean",
       "party": "DEM",
@@ -3734,54 +3646,6 @@
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
           "amount": 540.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2FL25018",
-      "name": "Mario Diaz-Balart",
-      "party": "REP",
-      "state": "FL",
-      "office": "H",
-      "district": "26",
-      "total": 76496.75,
-      "recipient_id": "C00376087",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 70496.75
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 3000.0
-        },
-        {
-          "name": "Sun PAC (SUNPAC)",
-          "amount": 3000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "",
-      "name": "Alvarado For Kentucky",
-      "party": "",
-      "state": "KY",
-      "office": "H",
-      "district": "",
-      "total": 75906.08,
-      "recipient_id": "C00912303",
-      "pacs": [
-        {
-          "name": "NORPAC",
-          "amount": 57480.0
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 18335.0
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 91.08
         }
       ]
     },
@@ -3870,22 +3734,86 @@
       ]
     },
     {
-      "candidate_id": "H0GA14048",
-      "name": "John Cowan",
-      "party": "REP",
-      "state": "GA",
+      "candidate_id": "H4CA35031",
+      "name": "Norma Torres",
+      "party": "DEM",
+      "state": "CA",
       "office": "H",
-      "district": "11",
-      "total": 73600.0,
-      "recipient_id": "C00938175",
+      "district": "35",
+      "total": 74512.06,
+      "recipient_id": "C00557652",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 58600.0
+          "amount": 74512.06
+        }
+      ]
+    },
+    {
+      "candidate_id": "",
+      "name": "Alvarado For Kentucky",
+      "party": "",
+      "state": "KY",
+      "office": "S",
+      "district": "",
+      "total": 74239.08,
+      "recipient_id": "C00912303",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 57480.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 16668.0
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 91.08
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4GA03126",
+      "name": "Brian Jack",
+      "party": "REP",
+      "state": "GA",
+      "office": "H",
+      "district": "03",
+      "total": 73671.81,
+      "recipient_id": "C00872473",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 58671.81
         },
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 15000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2IA03119",
+      "name": "Zach Nunn",
+      "party": "REP",
+      "state": "IA",
+      "office": "H",
+      "district": "03",
+      "total": 73136.96,
+      "recipient_id": "C00784389",
+      "pacs": [
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 30465.15
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 24671.81
+        },
+        {
+          "name": "Florida Congressional Committee / US Israel PAC",
+          "amount": 18000.0
         }
       ]
     },
@@ -3910,22 +3838,6 @@
       ]
     },
     {
-      "candidate_id": "H4CA20082",
-      "name": "Jim Costa",
-      "party": "DEM",
-      "state": "CA",
-      "office": "H",
-      "district": "21",
-      "total": 72262.05,
-      "recipient_id": "C00391029",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 72262.05
-        }
-      ]
-    },
-    {
       "candidate_id": "",
       "name": "Desmond Victory Fund",
       "party": "",
@@ -3942,26 +3854,38 @@
       ]
     },
     {
-      "candidate_id": "H4CA33119",
-      "name": "Ted Lieu",
+      "candidate_id": "H2CA31125",
+      "name": "Pete Aguilar",
       "party": "DEM",
       "state": "CA",
       "office": "H",
-      "district": "36",
-      "total": 71883.03,
-      "recipient_id": "C00556506",
+      "district": "33",
+      "total": 71312.06,
+      "recipient_id": "C00510461",
       "pacs": [
         {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 15000.0
+        },
+        {
+          "name": "To Protect Our Heritage PAC",
+          "amount": 15000.0
+        },
+        {
+          "name": "Maryland Assoc. for Concerned Citizens",
+          "amount": 15000.0
+        },
+        {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 61383.03
+          "amount": 9812.06
+        },
+        {
+          "name": "JStreetPAC",
+          "amount": 9750.0
         },
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 7500.0
-        },
-        {
-          "name": "Sun PAC (SUNPAC)",
-          "amount": 3000.0
+          "amount": 6750.0
         }
       ]
     },
@@ -3982,98 +3906,26 @@
       ]
     },
     {
-      "candidate_id": "H8IA02043",
-      "name": "Mariannette Jane Miller-Meeks",
-      "party": "REP",
-      "state": "IA",
-      "office": "H",
-      "district": "01",
-      "total": 71137.11,
-      "recipient_id": "C00558825",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 33471.78
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 27165.33
-        },
-        {
-          "name": "Florida Congressional Committee / US Israel PAC",
-          "amount": 10500.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H8PA18199",
-      "name": "Guy Mr. Reschenthaler",
-      "party": "REP",
-      "state": "PA",
-      "office": "H",
-      "district": "14",
-      "total": 70861.8,
-      "recipient_id": "C00657833",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 46846.8
-        },
-        {
-          "name": "NORPAC",
-          "amount": 24000.0
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 15.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6TX15162",
-      "name": "Vicente Gonzalez",
+      "candidate_id": "H4CA33119",
+      "name": "Ted Lieu",
       "party": "DEM",
-      "state": "TX",
+      "state": "CA",
       "office": "H",
-      "district": "34",
-      "total": 70632.03,
-      "recipient_id": "C00592659",
+      "district": "36",
+      "total": 70381.03,
+      "recipient_id": "C00556506",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 62632.03
-        },
-        {
-          "name": "Maryland Assoc. for Concerned Citizens",
-          "amount": 6000.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6NY03247",
-      "name": "Thomas Suozzi",
-      "party": "DEM",
-      "state": "NY",
-      "office": "H",
-      "district": "03",
-      "total": 70122.06,
-      "recipient_id": "C00607200",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 56122.06
+          "amount": 59881.03
         },
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 12000.0
+          "amount": 7500.0
         },
         {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
+          "name": "Sun PAC (SUNPAC)",
+          "amount": 3000.0
         }
       ]
     },
@@ -4100,7 +3952,7 @@
       "state": "TX",
       "office": "H",
       "district": "12",
-      "total": 69239.98,
+      "total": 69139.98,
       "recipient_id": "C00855528",
       "pacs": [
         {
@@ -4109,23 +3961,7 @@
         },
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 13396.78
-        }
-      ]
-    },
-    {
-      "candidate_id": "H0WA02080",
-      "name": "Rick Larsen",
-      "party": "DEM",
-      "state": "WA",
-      "office": "H",
-      "district": "02",
-      "total": 68962.06,
-      "recipient_id": "C00345546",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 68962.06
+          "amount": 13296.78
         }
       ]
     },
@@ -4150,70 +3986,78 @@
       ]
     },
     {
-      "candidate_id": "H2CA31125",
-      "name": "Pete Aguilar",
-      "party": "DEM",
-      "state": "CA",
+      "candidate_id": "H8IA02043",
+      "name": "Mariannette Jane Miller-Meeks",
+      "party": "REP",
+      "state": "IA",
       "office": "H",
-      "district": "33",
-      "total": 66587.06,
-      "recipient_id": "C00510461",
+      "district": "01",
+      "total": 67112.11,
+      "recipient_id": "C00558825",
       "pacs": [
         {
-          "name": "To Protect Our Heritage PAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "Maryland Assoc. for Concerned Citizens",
-          "amount": 15000.0
-        },
-        {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 10087.06
+          "amount": 29446.78
         },
         {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 10000.0
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 27165.33
         },
         {
-          "name": "JStreetPAC",
-          "amount": 9750.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 6750.0
+          "name": "Florida Congressional Committee / US Israel PAC",
+          "amount": 10500.0
         }
       ]
     },
     {
-      "candidate_id": "H2OH01194",
-      "name": "Greg Landsman",
+      "candidate_id": "H6NV04020",
+      "name": "Susie Lee",
       "party": "DEM",
-      "state": "OH",
+      "state": "NV",
       "office": "H",
-      "district": "01",
-      "total": 65993.06,
-      "recipient_id": "C00800276",
+      "district": "03",
+      "total": 66812.03,
+      "recipient_id": "C00655613",
       "pacs": [
         {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 29475.0
-        },
-        {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 16518.06
+          "amount": 56312.03
         },
         {
-          "name": "To Protect Our Heritage PAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "Sun PAC (SUNPAC)",
-          "amount": 3000.0
+          "name": "Maryland Assoc. for Concerned Citizens",
+          "amount": 6000.0
         },
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
+          "amount": 3000.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 1500.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6NY03247",
+      "name": "Thomas Suozzi",
+      "party": "DEM",
+      "state": "NY",
+      "office": "H",
+      "district": "03",
+      "total": 65112.06,
+      "recipient_id": "C00607200",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 50112.06
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 12000.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
         }
       ]
     },
@@ -4250,50 +4094,46 @@
       ]
     },
     {
-      "candidate_id": "H0FL03175",
-      "name": "Kat Cammack",
-      "party": "REP",
-      "state": "FL",
+      "candidate_id": "H6AZ07105",
+      "name": "Daniel Hernandez",
+      "party": "DEM",
+      "state": "AZ",
       "office": "H",
-      "district": "03",
-      "total": 64449.52,
-      "recipient_id": "C00730895",
+      "district": "07",
+      "total": 64149.0,
+      "recipient_id": "C00900456",
       "pacs": [
         {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 49021.78
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 49149.0
         },
         {
-          "name": "Florida Congressional Committee / US Israel PAC",
-          "amount": 10500.0
-        },
-        {
-          "name": "NORPAC",
-          "amount": 4500.0
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 427.74
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 15000.0
         }
       ]
     },
     {
-      "candidate_id": "H2TN07103",
-      "name": "David Kustoff",
-      "party": "REP",
-      "state": "TN",
+      "candidate_id": "H6TX15162",
+      "name": "Vicente Gonzalez",
+      "party": "DEM",
+      "state": "TX",
       "office": "H",
-      "district": "08",
-      "total": 64211.17,
-      "recipient_id": "C00614826",
+      "district": "34",
+      "total": 63632.03,
+      "recipient_id": "C00592659",
       "pacs": [
         {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 40614.39
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 54632.03
         },
         {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 23596.78
+          "name": "Maryland Assoc. for Concerned Citizens",
+          "amount": 6000.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
         }
       ]
     },
@@ -4314,6 +4154,46 @@
       ]
     },
     {
+      "candidate_id": "H4CA20082",
+      "name": "Jim Costa",
+      "party": "DEM",
+      "state": "CA",
+      "office": "H",
+      "district": "21",
+      "total": 62678.71,
+      "recipient_id": "C00391029",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 62678.71
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4NY26078",
+      "name": "Timothy Kennedy",
+      "party": "DEM",
+      "state": "NY",
+      "office": "H",
+      "district": "26",
+      "total": 62532.06,
+      "recipient_id": "C00856526",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 52332.06
+        },
+        {
+          "name": "Maryland Assoc. for Concerned Citizens",
+          "amount": 9000.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 1200.0
+        }
+      ]
+    },
+    {
       "candidate_id": "H6IN03229",
       "name": "James E Hon. Banks",
       "party": "REP",
@@ -4330,22 +4210,50 @@
       ]
     },
     {
-      "candidate_id": "H4MO08162",
-      "name": "Jason T Smith",
-      "party": "REP",
-      "state": "MO",
+      "candidate_id": "H2OH01194",
+      "name": "Greg Landsman",
+      "party": "DEM",
+      "state": "OH",
       "office": "H",
-      "district": "08",
-      "total": 60096.81,
-      "recipient_id": "C00541862",
+      "district": "01",
+      "total": 61491.06,
+      "recipient_id": "C00800276",
+      "pacs": [
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 29475.0
+        },
+        {
+          "name": "To Protect Our Heritage PAC",
+          "amount": 15000.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 11016.06
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        },
+        {
+          "name": "Sun PAC (SUNPAC)",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0WA02080",
+      "name": "Rick Larsen",
+      "party": "DEM",
+      "state": "WA",
+      "office": "H",
+      "district": "02",
+      "total": 60712.06,
+      "recipient_id": "C00345546",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 45096.81
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 15000.0
+          "amount": 60712.06
         }
       ]
     },
@@ -4382,22 +4290,50 @@
       ]
     },
     {
-      "candidate_id": "H6AZ07105",
-      "name": "Daniel Hernandez",
-      "party": "DEM",
-      "state": "AZ",
+      "candidate_id": "H2TN07103",
+      "name": "David Kustoff",
+      "party": "REP",
+      "state": "TN",
       "office": "H",
-      "district": "07",
-      "total": 59149.0,
-      "recipient_id": "C00900456",
+      "district": "08",
+      "total": 59711.17,
+      "recipient_id": "C00614826",
       "pacs": [
         {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 49149.0
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 40614.39
         },
         {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 10000.0
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 19096.78
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0FL03175",
+      "name": "Kat Cammack",
+      "party": "REP",
+      "state": "FL",
+      "office": "H",
+      "district": "03",
+      "total": 59074.52,
+      "recipient_id": "C00730895",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 43646.78
+        },
+        {
+          "name": "Florida Congressional Committee / US Israel PAC",
+          "amount": 10500.0
+        },
+        {
+          "name": "NORPAC",
+          "amount": 4500.0
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 427.74
         }
       ]
     },
@@ -4434,12 +4370,32 @@
       ]
     },
     {
-      "candidate_id": "S8OR00207",
-      "name": "Jeffrey Alan Merkley",
-      "party": "DEM",
+      "candidate_id": "H0GA14048",
+      "name": "John Cowan",
+      "party": "REP",
+      "state": "GA",
+      "office": "H",
+      "district": "11",
+      "total": 58400.0,
+      "recipient_id": "C00938175",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 43400.0
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 15000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "",
+      "name": "Jeff Merkley For Oregon",
+      "party": "",
       "state": "OR",
-      "office": "S",
-      "district": "00",
+      "office": "H",
+      "district": "",
       "total": 57927.0,
       "recipient_id": "C00437277",
       "pacs": [
@@ -4498,12 +4454,12 @@
       ]
     },
     {
-      "candidate_id": "S0NY00410",
-      "name": "Kirsten Gillibrand",
-      "party": "DEM",
-      "state": "NY",
-      "office": "S",
-      "district": "00",
+      "candidate_id": "",
+      "name": "Gillibrand For Senate",
+      "party": "",
+      "state": "DC",
+      "office": "H",
+      "district": "",
       "total": 57000.0,
       "recipient_id": "C00413914",
       "pacs": [
@@ -4514,38 +4470,46 @@
       ]
     },
     {
-      "candidate_id": "H0IN05326",
-      "name": "Victoria Spartz",
+      "candidate_id": "H8PA18199",
+      "name": "Guy Mr. Reschenthaler",
       "party": "REP",
-      "state": "IN",
+      "state": "PA",
       "office": "H",
-      "district": "05",
-      "total": 56596.81,
-      "recipient_id": "C00737767",
+      "district": "14",
+      "total": 56778.47,
+      "recipient_id": "C00657833",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 53596.81
+          "amount": 32763.47
+        },
+        {
+          "name": "NORPAC",
+          "amount": 24000.0
         },
         {
           "name": "Republican Jewish Coalition PAC",
-          "amount": 3000.0
+          "amount": 15.0
         }
       ]
     },
     {
-      "candidate_id": "H6TX08209",
-      "name": "Jessica Hart Steinmann",
+      "candidate_id": "H4MO08162",
+      "name": "Jason T Smith",
       "party": "REP",
-      "state": "TX",
+      "state": "MO",
       "office": "H",
       "district": "08",
-      "total": 55836.0,
-      "recipient_id": "C00919530",
+      "total": 55721.81,
+      "recipient_id": "C00541862",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 55836.0
+          "amount": 40721.81
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 15000.0
         }
       ]
     },
@@ -4566,6 +4530,26 @@
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
           "amount": 10650.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0IN05326",
+      "name": "Victoria Spartz",
+      "party": "REP",
+      "state": "IN",
+      "office": "H",
+      "district": "05",
+      "total": 55596.81,
+      "recipient_id": "C00737767",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 52596.81
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 3000.0
         }
       ]
     },
@@ -4612,7 +4596,7 @@
       "state": "PA",
       "office": "H",
       "district": "07",
-      "total": 54610.47,
+      "total": 54585.47,
       "recipient_id": "C00846501",
       "pacs": [
         {
@@ -4621,31 +4605,11 @@
         },
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 10971.81
+          "amount": 10946.81
         },
         {
           "name": "Florida Congressional Committee / US Israel PAC",
           "amount": 10500.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H8NV03036",
-      "name": "Dina Titus",
-      "party": "DEM",
-      "state": "NV",
-      "office": "H",
-      "district": "01",
-      "total": 54512.06,
-      "recipient_id": "C00499467",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 52512.06
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
         }
       ]
     },
@@ -4706,22 +4670,22 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "Conservative Tom Sell For Congress",
-      "party": "",
-      "state": "TX",
+      "candidate_id": "H2VA02064",
+      "name": "Jennifer Kiggans",
+      "party": "REP",
+      "state": "VA",
       "office": "H",
-      "district": "",
-      "total": 53668.08,
-      "recipient_id": "C00926345",
+      "district": "02",
+      "total": 53726.78,
+      "recipient_id": "C00776120",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 53577.0
+          "amount": 32171.78
         },
         {
           "name": "Republican Jewish Coalition PAC",
-          "amount": 91.08
+          "amount": 21555.0
         }
       ]
     },
@@ -4730,9 +4694,9 @@
       "name": "Jeffries For Congress",
       "party": "",
       "state": "DC",
-      "office": "H",
+      "office": "S",
       "district": "",
-      "total": 53655.0,
+      "total": 53645.0,
       "recipient_id": "C00503052",
       "pacs": [
         {
@@ -4745,7 +4709,7 @@
         },
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 30.0
+          "amount": 20.0
         }
       ]
     },
@@ -4774,29 +4738,13 @@
       ]
     },
     {
-      "candidate_id": "H4NC13116",
-      "name": "Brad Knott",
-      "party": "REP",
-      "state": "NC",
-      "office": "H",
-      "district": "13",
-      "total": 53437.81,
-      "recipient_id": "C00855361",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 53437.81
-        }
-      ]
-    },
-    {
       "candidate_id": "",
       "name": "Clarke For Congress",
       "party": "",
       "state": "NY",
       "office": "H",
       "district": "",
-      "total": 53293.53,
+      "total": 53283.53,
       "recipient_id": "C00415331",
       "pacs": [
         {
@@ -4805,23 +4753,7 @@
         },
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 42.06
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2OH03067",
-      "name": "Michael R Rep. Turner",
-      "party": "REP",
-      "state": "OH",
-      "office": "H",
-      "district": "10",
-      "total": 53220.81,
-      "recipient_id": "C00373001",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 53220.81
+          "amount": 32.06
         }
       ]
     },
@@ -4882,6 +4814,42 @@
       ]
     },
     {
+      "candidate_id": "H6MD05321",
+      "name": "Adrian Boafo",
+      "party": "DEM",
+      "state": "MD",
+      "office": "H",
+      "district": "05",
+      "total": 50700.0,
+      "recipient_id": "C00933994",
+      "pacs": [
+        {
+          "name": "Citizens Organized PAC",
+          "amount": 15000.0
+        },
+        {
+          "name": "To Protect Our Heritage PAC",
+          "amount": 9000.0
+        },
+        {
+          "name": "CityPAC",
+          "amount": 9000.0
+        },
+        {
+          "name": "Sun PAC (SUNPAC)",
+          "amount": 9000.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 6000.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 2700.0
+        }
+      ]
+    },
+    {
       "candidate_id": "",
       "name": "Team Alme",
       "party": "",
@@ -4894,34 +4862,6 @@
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 50598.9
-        }
-      ]
-    },
-    {
-      "candidate_id": "H8NY22177",
-      "name": "Josh Riley",
-      "party": "DEM",
-      "state": "NY",
-      "office": "H",
-      "district": "19",
-      "total": 50322.06,
-      "recipient_id": "C00793760",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 21322.06
-        },
-        {
-          "name": "Maryland Assoc. for Concerned Citizens",
-          "amount": 18000.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 9000.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
         }
       ]
     },
@@ -4962,6 +4902,34 @@
       ]
     },
     {
+      "candidate_id": "H8NY22177",
+      "name": "Josh Riley",
+      "party": "DEM",
+      "state": "NY",
+      "office": "H",
+      "district": "19",
+      "total": 50202.06,
+      "recipient_id": "C00793760",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 20202.06
+        },
+        {
+          "name": "Maryland Assoc. for Concerned Citizens",
+          "amount": 18000.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 9000.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
       "candidate_id": "H8CO07045",
       "name": "Brittany Louise Pettersen",
       "party": "DEM",
@@ -4978,26 +4946,6 @@
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
           "amount": 10050.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2VA02064",
-      "name": "Jennifer Kiggans",
-      "party": "REP",
-      "state": "VA",
-      "office": "H",
-      "district": "02",
-      "total": 49726.78,
-      "recipient_id": "C00776120",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 28171.78
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 21555.0
         }
       ]
     },
@@ -5022,6 +4970,30 @@
       ]
     },
     {
+      "candidate_id": "H2CA13115",
+      "name": "Adam C. Gray",
+      "party": "DEM",
+      "state": "CA",
+      "office": "H",
+      "district": "13",
+      "total": 48962.08,
+      "recipient_id": "C00801431",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 37162.06
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 8800.02
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
       "candidate_id": "H8VA05106",
       "name": "Thomas Perriello",
       "party": "DEM",
@@ -5034,42 +5006,6 @@
         {
           "name": "JStreetPAC",
           "amount": 48825.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6MD05321",
-      "name": "Adrian Boafo",
-      "party": "DEM",
-      "state": "MD",
-      "office": "H",
-      "district": "05",
-      "total": 48700.0,
-      "recipient_id": "C00933994",
-      "pacs": [
-        {
-          "name": "Citizens Organized PAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "To Protect Our Heritage PAC",
-          "amount": 9000.0
-        },
-        {
-          "name": "CityPAC",
-          "amount": 9000.0
-        },
-        {
-          "name": "Sun PAC (SUNPAC)",
-          "amount": 9000.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 4000.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 2700.0
         }
       ]
     },
@@ -5090,26 +5026,46 @@
       ]
     },
     {
-      "candidate_id": "H2CA13115",
-      "name": "Adam C. Gray",
+      "candidate_id": "H6IL02355",
+      "name": "Donna Miller",
       "party": "DEM",
-      "state": "CA",
+      "state": "IL",
       "office": "H",
-      "district": "13",
-      "total": 48187.08,
-      "recipient_id": "C00801431",
+      "district": "02",
+      "total": 48450.0,
+      "recipient_id": "C00911164",
       "pacs": [
         {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 37387.06
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 27450.0
         },
         {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 8800.02
+          "name": "To Protect Our Heritage PAC",
+          "amount": 15000.0
         },
         {
           "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
+          "amount": 3000.0
+        },
+        {
+          "name": "CityPAC",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "",
+      "name": "Jewish Democracy Project",
+      "party": "",
+      "state": "DC",
+      "office": "H",
+      "district": "",
+      "total": 48000.0,
+      "recipient_id": "C00951160",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 48000.0
         }
       ]
     },
@@ -5146,34 +5102,6 @@
       ]
     },
     {
-      "candidate_id": "H6IL02355",
-      "name": "Donna Miller",
-      "party": "DEM",
-      "state": "IL",
-      "office": "H",
-      "district": "02",
-      "total": 47450.0,
-      "recipient_id": "C00911164",
-      "pacs": [
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 27450.0
-        },
-        {
-          "name": "To Protect Our Heritage PAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "CityPAC",
-          "amount": 3000.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
-        }
-      ]
-    },
-    {
       "candidate_id": "H2CA47188",
       "name": "Robert Garcia",
       "party": "DEM",
@@ -5206,22 +5134,18 @@
       ]
     },
     {
-      "candidate_id": "H8MN08043",
-      "name": "Peter Allen Stauber",
+      "candidate_id": "H2OH03067",
+      "name": "Michael R Rep. Turner",
       "party": "REP",
-      "state": "MN",
+      "state": "OH",
       "office": "H",
-      "district": "08",
-      "total": 45546.81,
-      "recipient_id": "C00650697",
+      "district": "10",
+      "total": 45508.79,
+      "recipient_id": "C00373001",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 42546.81
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 3000.0
+          "amount": 45508.79
         }
       ]
     },
@@ -5254,42 +5178,6 @@
         {
           "name": "JStreetPAC",
           "amount": 44658.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6TX09140",
-      "name": "Alexandra Mealer",
-      "party": "REP",
-      "state": "TX",
-      "office": "H",
-      "district": "09",
-      "total": 43606.08,
-      "recipient_id": "C00917112",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 43500.0
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 106.08
-        }
-      ]
-    },
-    {
-      "candidate_id": "H4SC01313",
-      "name": "Sheri Biggs",
-      "party": "REP",
-      "state": "SC",
-      "office": "H",
-      "district": "03",
-      "total": 43296.78,
-      "recipient_id": "C00866426",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 43296.78
         }
       ]
     },
@@ -5386,6 +5274,26 @@
       ]
     },
     {
+      "candidate_id": "H6TX09140",
+      "name": "Alexandra Mealer",
+      "party": "REP",
+      "state": "TX",
+      "office": "H",
+      "district": "09",
+      "total": 40606.08,
+      "recipient_id": "C00917112",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 40500.0
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 106.08
+        }
+      ]
+    },
+    {
       "candidate_id": "H8CA49074",
       "name": "Sara Jacobs",
       "party": "DEM",
@@ -5462,18 +5370,74 @@
       ]
     },
     {
-      "candidate_id": "H2NC13243",
-      "name": "Pat Harrigan",
+      "candidate_id": "H4NC13116",
+      "name": "Brad Knott",
       "party": "REP",
       "state": "NC",
       "office": "H",
-      "district": "10",
-      "total": 40096.81,
-      "recipient_id": "C00802298",
+      "district": "13",
+      "total": 40098.79,
+      "recipient_id": "C00855361",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 40096.81
+          "amount": 40098.79
+        }
+      ]
+    },
+    {
+      "candidate_id": "",
+      "name": "Conservative Tom Sell For Congress",
+      "party": "",
+      "state": "TX",
+      "office": "S",
+      "district": "",
+      "total": 40095.08,
+      "recipient_id": "C00926345",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 40004.0
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 91.08
+        }
+      ]
+    },
+    {
+      "candidate_id": "H8NV03036",
+      "name": "Dina Titus",
+      "party": "DEM",
+      "state": "NV",
+      "office": "H",
+      "district": "01",
+      "total": 40012.06,
+      "recipient_id": "C00499467",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 37012.06
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6TX08209",
+      "name": "Jessica Hart Steinmann",
+      "party": "REP",
+      "state": "TX",
+      "office": "H",
+      "district": "08",
+      "total": 39780.0,
+      "recipient_id": "C00919530",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 39780.0
         }
       ]
     },
@@ -5494,26 +5458,6 @@
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
           "amount": 9000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "",
-      "name": "Pete Ricketts For Senate",
-      "party": "",
-      "state": "NE",
-      "office": "H",
-      "district": "",
-      "total": 38678.18,
-      "recipient_id": "C00832436",
-      "pacs": [
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 21506.4
-        },
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 17171.78
         }
       ]
     },
@@ -5622,6 +5566,26 @@
       ]
     },
     {
+      "candidate_id": "",
+      "name": "Pete Ricketts For Senate",
+      "party": "",
+      "state": "NE",
+      "office": "H",
+      "district": "",
+      "total": 36678.18,
+      "recipient_id": "C00832436",
+      "pacs": [
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 21506.4
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 15171.78
+        }
+      ]
+    },
+    {
       "candidate_id": "H6MD07020",
       "name": "Kweisi Mfume",
       "party": "DEM",
@@ -5690,34 +5654,70 @@
       ]
     },
     {
-      "candidate_id": "H4NC14015",
-      "name": "Tim Moore",
+      "candidate_id": "H2NC13243",
+      "name": "Pat Harrigan",
       "party": "REP",
       "state": "NC",
       "office": "H",
-      "district": "14",
-      "total": 36096.78,
-      "recipient_id": "C00856005",
+      "district": "10",
+      "total": 36092.79,
+      "recipient_id": "C00802298",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 36096.78
+          "amount": 36092.79
         }
       ]
     },
     {
-      "candidate_id": "H0TX13228",
-      "name": "Ronny Lynn Jackson",
-      "party": "REP",
-      "state": "TX",
+      "candidate_id": "H4CA29141",
+      "name": "Luz Rivas",
+      "party": "DEM",
+      "state": "CA",
       "office": "H",
-      "district": "13",
+      "district": "29",
+      "total": 36012.06,
+      "recipient_id": "C00857417",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 21012.06
+        },
+        {
+          "name": "Sun PAC (SUNPAC)",
+          "amount": 15000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6KY01110",
+      "name": "James Comer",
+      "party": "REP",
+      "state": "KY",
+      "office": "H",
+      "district": "01",
       "total": 35812.78,
-      "recipient_id": "C00730531",
+      "recipient_id": "C00588764",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
           "amount": 35812.78
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4SC01313",
+      "name": "Sheri Biggs",
+      "party": "REP",
+      "state": "SC",
+      "office": "H",
+      "district": "03",
+      "total": 35771.78,
+      "recipient_id": "C00866426",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 35771.78
         }
       ]
     },
@@ -5734,86 +5734,6 @@
         {
           "name": "JStreetPAC",
           "amount": 35154.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6FL04105",
-      "name": "John Rutherford",
-      "party": "REP",
-      "state": "FL",
-      "office": "H",
-      "district": "05",
-      "total": 35146.78,
-      "recipient_id": "C00615294",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 35146.78
-        }
-      ]
-    },
-    {
-      "candidate_id": "",
-      "name": "Chris Gober For Texas",
-      "party": "",
-      "state": "TX",
-      "office": "H",
-      "district": "",
-      "total": 35091.08,
-      "recipient_id": "C00922062",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 35000.0
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 91.08
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6CA24113",
-      "name": "Brad Sherman",
-      "party": "DEM",
-      "state": "CA",
-      "office": "H",
-      "district": "32",
-      "total": 35012.06,
-      "recipient_id": "C00308742",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15012.06
-        },
-        {
-          "name": "NORPAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 5000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H4CA29141",
-      "name": "Luz Rivas",
-      "party": "DEM",
-      "state": "CA",
-      "office": "H",
-      "district": "29",
-      "total": 35012.06,
-      "recipient_id": "C00857417",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 20012.06
-        },
-        {
-          "name": "Sun PAC (SUNPAC)",
-          "amount": 15000.0
         }
       ]
     },
@@ -5838,6 +5758,26 @@
       ]
     },
     {
+      "candidate_id": "H8MN08043",
+      "name": "Peter Allen Stauber",
+      "party": "REP",
+      "state": "MN",
+      "office": "H",
+      "district": "08",
+      "total": 34796.81,
+      "recipient_id": "C00650697",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 31796.81
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
       "candidate_id": "H6OH04082",
       "name": "James D. Jordan",
       "party": "REP",
@@ -5858,58 +5798,6 @@
       ]
     },
     {
-      "candidate_id": "H8FL27185",
-      "name": "Maria Elvira Salazar",
-      "party": "REP",
-      "state": "FL",
-      "office": "H",
-      "district": "27",
-      "total": 34580.34,
-      "recipient_id": "C00714261",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 25596.81
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 8983.53
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6NE03115",
-      "name": "Adrian Smith",
-      "party": "REP",
-      "state": "NE",
-      "office": "H",
-      "district": "03",
-      "total": 34383.81,
-      "recipient_id": "C00412890",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 34383.81
-        }
-      ]
-    },
-    {
-      "candidate_id": "H4AR02141",
-      "name": "James French Hill",
-      "party": "REP",
-      "state": "AR",
-      "office": "H",
-      "district": "02",
-      "total": 34346.78,
-      "recipient_id": "C00551275",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 34346.78
-        }
-      ]
-    },
-    {
       "candidate_id": "H6TX35087",
       "name": "Carlos Jr. De La Cruz",
       "party": "REP",
@@ -5922,22 +5810,6 @@
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 34225.08
-        }
-      ]
-    },
-    {
-      "candidate_id": "H0AR03055",
-      "name": "Stephen A The Hon Womack",
-      "party": "REP",
-      "state": "AR",
-      "office": "H",
-      "district": "03",
-      "total": 33096.81,
-      "recipient_id": "C00477745",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 33096.81
         }
       ]
     },
@@ -5962,22 +5834,26 @@
       ]
     },
     {
-      "candidate_id": "H6FL01390",
-      "name": "Jimmy Jr. Patronis",
-      "party": "REP",
-      "state": "FL",
+      "candidate_id": "H6CA24113",
+      "name": "Brad Sherman",
+      "party": "DEM",
+      "state": "CA",
       "office": "H",
-      "district": "01",
-      "total": 32301.69,
-      "recipient_id": "C00893594",
+      "district": "32",
+      "total": 32512.06,
+      "recipient_id": "C00308742",
       "pacs": [
         {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 16596.78
+          "name": "NORPAC",
+          "amount": 15000.0
         },
         {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 15704.91
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10012.06
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 7500.0
         }
       ]
     },
@@ -6018,22 +5894,6 @@
         {
           "name": "Sun PAC (SUNPAC)",
           "amount": 3000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "",
-      "name": "Jewish Democracy Project",
-      "party": "",
-      "state": "DC",
-      "office": "H",
-      "district": "",
-      "total": 32000.0,
-      "recipient_id": "C00951160",
-      "pacs": [
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 32000.0
         }
       ]
     },
@@ -6114,6 +5974,22 @@
       ]
     },
     {
+      "candidate_id": "H6FL04105",
+      "name": "John Rutherford",
+      "party": "REP",
+      "state": "FL",
+      "office": "H",
+      "district": "05",
+      "total": 31396.78,
+      "recipient_id": "C00615294",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 31396.78
+        }
+      ]
+    },
+    {
       "candidate_id": "H4CA30149",
       "name": "Laura Friedman",
       "party": "DEM",
@@ -6134,34 +6010,18 @@
       ]
     },
     {
-      "candidate_id": "H8CA04152",
-      "name": "Thomas Mcclintock",
+      "candidate_id": "H4NC14015",
+      "name": "Tim Moore",
       "party": "REP",
-      "state": "CA",
+      "state": "NC",
       "office": "H",
-      "district": "05",
-      "total": 30996.81,
-      "recipient_id": "C00446815",
+      "district": "14",
+      "total": 31092.77,
+      "recipient_id": "C00856005",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 30996.81
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6KY01110",
-      "name": "James Comer",
-      "party": "REP",
-      "state": "KY",
-      "office": "H",
-      "district": "01",
-      "total": 30812.78,
-      "recipient_id": "C00588764",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 30812.78
+          "amount": 31092.77
         }
       ]
     },
@@ -6194,26 +6054,6 @@
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 30030.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H8WA08189",
-      "name": "Kim Dr. Schrier",
-      "party": "DEM",
-      "state": "WA",
-      "office": "H",
-      "district": "08",
-      "total": 30024.06,
-      "recipient_id": "C00652628",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 21312.06
-        },
-        {
-          "name": "JStreetPAC",
-          "amount": 8712.0
         }
       ]
     },
@@ -6322,18 +6162,38 @@
       ]
     },
     {
-      "candidate_id": "H4OH02248",
-      "name": "David Taylor",
+      "candidate_id": "H8FL27185",
+      "name": "Maria Elvira Salazar",
       "party": "REP",
-      "state": "OH",
+      "state": "FL",
       "office": "H",
-      "district": "02",
-      "total": 29346.81,
-      "recipient_id": "C00860213",
+      "district": "27",
+      "total": 29580.34,
+      "recipient_id": "C00714261",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 29346.81
+          "amount": 20596.81
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 8983.53
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4AR02141",
+      "name": "James French Hill",
+      "party": "REP",
+      "state": "AR",
+      "office": "H",
+      "district": "02",
+      "total": 29346.78,
+      "recipient_id": "C00551275",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 29346.78
         }
       ]
     },
@@ -6354,22 +6214,22 @@
       ]
     },
     {
-      "candidate_id": "H2FL15241",
-      "name": "Laurel Lee",
-      "party": "REP",
-      "state": "FL",
-      "office": "H",
-      "district": "15",
-      "total": 28985.55,
-      "recipient_id": "C00815373",
+      "candidate_id": "",
+      "name": "Chris Gober For Texas",
+      "party": "",
+      "state": "TX",
+      "office": "S",
+      "district": "",
+      "total": 29091.08,
+      "recipient_id": "C00922062",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15096.81
+          "amount": 29000.0
         },
         {
           "name": "Republican Jewish Coalition PAC",
-          "amount": 13888.74
+          "amount": 91.08
         }
       ]
     },
@@ -6386,6 +6246,34 @@
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 28893.33
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6IL08329",
+      "name": "Melissa Luburich Bean",
+      "party": "DEM",
+      "state": "IL",
+      "office": "H",
+      "district": "08",
+      "total": 28200.0,
+      "recipient_id": "C00919183",
+      "pacs": [
+        {
+          "name": "To Protect Our Heritage PAC",
+          "amount": 15000.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 9450.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 750.0
         }
       ]
     },
@@ -6454,6 +6342,22 @@
       ]
     },
     {
+      "candidate_id": "H6NE03115",
+      "name": "Adrian Smith",
+      "party": "REP",
+      "state": "NE",
+      "office": "H",
+      "district": "03",
+      "total": 27954.81,
+      "recipient_id": "C00412890",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 27954.81
+        }
+      ]
+    },
+    {
       "candidate_id": "H6CA01269",
       "name": "Mike Mcguire",
       "party": "DEM",
@@ -6490,30 +6394,38 @@
       ]
     },
     {
-      "candidate_id": "H6IL08329",
-      "name": "Melissa Luburich Bean",
-      "party": "DEM",
-      "state": "IL",
+      "candidate_id": "H6FL01390",
+      "name": "Jimmy Jr. Patronis",
+      "party": "REP",
+      "state": "FL",
       "office": "H",
-      "district": "08",
-      "total": 27200.0,
-      "recipient_id": "C00919183",
+      "district": "01",
+      "total": 27301.69,
+      "recipient_id": "C00893594",
       "pacs": [
         {
-          "name": "To Protect Our Heritage PAC",
-          "amount": 15000.0
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 9450.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 15704.91
         },
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 750.0
+          "amount": 11596.78
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0TX13228",
+      "name": "Ronny Lynn Jackson",
+      "party": "REP",
+      "state": "TX",
+      "office": "H",
+      "district": "13",
+      "total": 27240.78,
+      "recipient_id": "C00730531",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 27240.78
         }
       ]
     },
@@ -6554,18 +6466,38 @@
       ]
     },
     {
-      "candidate_id": "H0GA08099",
-      "name": "James Austin Scott",
+      "candidate_id": "H4OH02248",
+      "name": "David Taylor",
       "party": "REP",
-      "state": "GA",
+      "state": "OH",
       "office": "H",
-      "district": "08",
+      "district": "02",
       "total": 27096.81,
-      "recipient_id": "C00482737",
+      "recipient_id": "C00860213",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
           "amount": 27096.81
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4PA10104",
+      "name": "Janelle Stelson",
+      "party": "DEM",
+      "state": "PA",
+      "office": "H",
+      "district": "10",
+      "total": 26652.0,
+      "recipient_id": "C00852368",
+      "pacs": [
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 19152.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 7500.0
         }
       ]
     },
@@ -6582,6 +6514,22 @@
         {
           "name": "JStreetPAC",
           "amount": 26610.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0AR03055",
+      "name": "Stephen A The Hon Womack",
+      "party": "REP",
+      "state": "AR",
+      "office": "H",
+      "district": "03",
+      "total": 26596.81,
+      "recipient_id": "C00477745",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 26596.81
         }
       ]
     },
@@ -6638,12 +6586,12 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "Friends Of Dave Joyce",
-      "party": "",
+      "candidate_id": "H2OH14064",
+      "name": "David P. Joyce",
+      "party": "REP",
       "state": "OH",
       "office": "H",
-      "district": "",
+      "district": "14",
       "total": 26096.78,
       "recipient_id": "C00527457",
       "pacs": [
@@ -6690,42 +6638,6 @@
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
           "amount": 300.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H0GA14030",
-      "name": "Clay Fuller",
-      "party": "REP",
-      "state": "GA",
-      "office": "H",
-      "district": "14",
-      "total": 25671.78,
-      "recipient_id": "C00931709",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15171.78
-        },
-        {
-          "name": "NORPAC",
-          "amount": 10500.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H4TX26149",
-      "name": "Brandon Gill",
-      "party": "REP",
-      "state": "TX",
-      "office": "H",
-      "district": "26",
-      "total": 25596.78,
-      "recipient_id": "C00857359",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 25596.78
         }
       ]
     },
@@ -6798,6 +6710,22 @@
       ]
     },
     {
+      "candidate_id": "H8CA04152",
+      "name": "Thomas Mcclintock",
+      "party": "REP",
+      "state": "CA",
+      "office": "H",
+      "district": "05",
+      "total": 24396.81,
+      "recipient_id": "C00446815",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 24396.81
+        }
+      ]
+    },
+    {
       "candidate_id": "S6GA00408",
       "name": "Derek Dooley",
       "party": "REP",
@@ -6830,22 +6758,22 @@
       ]
     },
     {
-      "candidate_id": "H4PA10104",
-      "name": "Janelle Stelson",
+      "candidate_id": "H8WA08189",
+      "name": "Kim Dr. Schrier",
       "party": "DEM",
-      "state": "PA",
+      "state": "WA",
       "office": "H",
-      "district": "10",
-      "total": 24152.0,
-      "recipient_id": "C00852368",
+      "district": "08",
+      "total": 24024.06,
+      "recipient_id": "C00652628",
       "pacs": [
         {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 19152.0
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 15312.06
         },
         {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 5000.0
+          "name": "JStreetPAC",
+          "amount": 8712.0
         }
       ]
     },
@@ -6926,42 +6854,22 @@
       ]
     },
     {
-      "candidate_id": "H8AZ09040",
-      "name": "Greg Stanton",
-      "party": "DEM",
-      "state": "AZ",
+      "candidate_id": "H2FL15241",
+      "name": "Laurel Lee",
+      "party": "REP",
+      "state": "FL",
       "office": "H",
-      "district": "04",
-      "total": 23512.06,
-      "recipient_id": "C00657304",
+      "district": "15",
+      "total": 23985.55,
+      "recipient_id": "C00815373",
       "pacs": [
         {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 17512.06
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 13888.74
         },
         {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 6000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H0WA08046",
-      "name": "Suzan K Delbene",
-      "party": "DEM",
-      "state": "WA",
-      "office": "H",
-      "district": "01",
-      "total": 22566.03,
-      "recipient_id": "C00459099",
-      "pacs": [
-        {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15012.03
-        },
-        {
-          "name": "JStreetPAC",
-          "amount": 7554.0
+          "amount": 10096.81
         }
       ]
     },
@@ -6982,6 +6890,22 @@
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
           "amount": 7500.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4TX26149",
+      "name": "Brandon Gill",
+      "party": "REP",
+      "state": "TX",
+      "office": "H",
+      "district": "26",
+      "total": 22096.78,
+      "recipient_id": "C00857359",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 22096.78
         }
       ]
     },
@@ -7030,30 +6954,6 @@
         {
           "name": "JStreetPAC",
           "amount": 21408.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H4AZ08108",
-      "name": "Abraham Hamadeh",
-      "party": "REP",
-      "state": "AZ",
-      "office": "H",
-      "district": "08",
-      "total": 21096.81,
-      "recipient_id": "C00853986",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15096.81
-        },
-        {
-          "name": "To Protect Our Heritage PAC",
-          "amount": 3000.0
-        },
-        {
-          "name": "CityPAC",
-          "amount": 3000.0
         }
       ]
     },
@@ -7122,6 +7022,26 @@
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
           "amount": 3000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0GA14030",
+      "name": "Clay Fuller",
+      "party": "REP",
+      "state": "GA",
+      "office": "H",
+      "district": "14",
+      "total": 20642.77,
+      "recipient_id": "C00931709",
+      "pacs": [
+        {
+          "name": "NORPAC",
+          "amount": 10500.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10142.77
         }
       ]
     },
@@ -7202,6 +7122,22 @@
       ]
     },
     {
+      "candidate_id": "H0GA08099",
+      "name": "James Austin Scott",
+      "party": "REP",
+      "state": "GA",
+      "office": "H",
+      "district": "08",
+      "total": 20096.81,
+      "recipient_id": "C00482737",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 20096.81
+        }
+      ]
+    },
+    {
       "candidate_id": "S6IA00272",
       "name": "Zach P Wahls",
       "party": "DEM",
@@ -7234,26 +7170,6 @@
       ]
     },
     {
-      "candidate_id": "H2AK01083",
-      "name": "Nicholas Iii Begich",
-      "party": "REP",
-      "state": "AK",
-      "office": "H",
-      "district": "00",
-      "total": 19403.55,
-      "recipient_id": "C00792341",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 19383.81
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 19.74
-        }
-      ]
-    },
-    {
       "candidate_id": "H6TX23273",
       "name": "Katy Padilla Stout",
       "party": "DEM",
@@ -7270,12 +7186,12 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "Lasher For Congress",
-      "party": "",
+      "candidate_id": "H6NY12172",
+      "name": "Micah Charles Lasher",
+      "party": "DEM",
       "state": "NY",
       "office": "H",
-      "district": "",
+      "district": "12",
       "total": 19074.0,
       "recipient_id": "C00918565",
       "pacs": [
@@ -7298,6 +7214,26 @@
         {
           "name": "JStreetPAC",
           "amount": 18675.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H8AZ09040",
+      "name": "Greg Stanton",
+      "party": "DEM",
+      "state": "AZ",
+      "office": "H",
+      "district": "04",
+      "total": 18512.06,
+      "recipient_id": "C00657304",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 12512.06
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 6000.0
         }
       ]
     },
@@ -7386,26 +7322,6 @@
       ]
     },
     {
-      "candidate_id": "H4CA27111",
-      "name": "George Whitesides",
-      "party": "DEM",
-      "state": "CA",
-      "office": "H",
-      "district": "27",
-      "total": 18012.06,
-      "recipient_id": "C00834028",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15762.06
-        },
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 2250.0
-        }
-      ]
-    },
-    {
       "candidate_id": "H0IL05096",
       "name": "Mike Quigley",
       "party": "DEM",
@@ -7442,26 +7358,6 @@
       ]
     },
     {
-      "candidate_id": "H0FL26036",
-      "name": "Carlos Gimenez",
-      "party": "REP",
-      "state": "FL",
-      "office": "H",
-      "district": "28",
-      "total": 17617.98,
-      "recipient_id": "C00735985",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15096.78
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 2521.2
-        }
-      ]
-    },
-    {
       "candidate_id": "H0TN04195",
       "name": "Scott Hon. Desjarlais",
       "party": "REP",
@@ -7482,6 +7378,26 @@
       ]
     },
     {
+      "candidate_id": "H0WA08046",
+      "name": "Suzan K Delbene",
+      "party": "DEM",
+      "state": "WA",
+      "office": "H",
+      "district": "01",
+      "total": 17566.03,
+      "recipient_id": "C00459099",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10012.03
+        },
+        {
+          "name": "JStreetPAC",
+          "amount": 7554.0
+        }
+      ]
+    },
+    {
       "candidate_id": "H4MS02068",
       "name": "Bennie G. Thompson",
       "party": "DEM",
@@ -7498,58 +7414,38 @@
       ]
     },
     {
-      "candidate_id": "H0LA01087",
-      "name": "Steve Mr Scalise",
+      "candidate_id": "H2AK01083",
+      "name": "Nicholas Iii Begich",
       "party": "REP",
-      "state": "LA",
+      "state": "AK",
       "office": "H",
-      "district": "01",
-      "total": 17256.75,
-      "recipient_id": "C00394957",
+      "district": "00",
+      "total": 17260.55,
+      "recipient_id": "C00792341",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15096.78
+          "amount": 17240.81
         },
         {
           "name": "Republican Jewish Coalition PAC",
-          "amount": 2159.97
+          "amount": 19.74
         }
       ]
     },
     {
-      "candidate_id": "H6IN09143",
-      "name": "Erin Houchin",
+      "candidate_id": "H2OK04055",
+      "name": "Tom Cole",
       "party": "REP",
-      "state": "IN",
+      "state": "OK",
       "office": "H",
-      "district": "09",
-      "total": 17221.81,
-      "recipient_id": "C00800649",
+      "district": "04",
+      "total": 17096.78,
+      "recipient_id": "C00379735",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 17221.81
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2FL14053",
-      "name": "Lois J. Frankel",
-      "party": "DEM",
-      "state": "FL",
-      "office": "H",
-      "district": "23",
-      "total": 17012.03,
-      "recipient_id": "C00494856",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15012.03
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
+          "amount": 17096.78
         }
       ]
     },
@@ -7570,22 +7466,18 @@
       ]
     },
     {
-      "candidate_id": "H0CA08135",
-      "name": "Jay Obernolte",
+      "candidate_id": "H6IN09143",
+      "name": "Erin Houchin",
       "party": "REP",
-      "state": "CA",
+      "state": "IN",
       "office": "H",
-      "district": "23",
-      "total": 16686.78,
-      "recipient_id": "C00720078",
+      "district": "09",
+      "total": 16721.81,
+      "recipient_id": "C00800649",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 16596.78
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 90.0
+          "amount": 16721.81
         }
       ]
     },
@@ -7606,26 +7498,6 @@
       ]
     },
     {
-      "candidate_id": "H4CO03357",
-      "name": "Jeffrey Hurd",
-      "party": "REP",
-      "state": "CO",
-      "office": "H",
-      "district": "03",
-      "total": 16596.78,
-      "recipient_id": "C00848333",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15096.78
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 1500.0
-        }
-      ]
-    },
-    {
       "candidate_id": "H4MO05234",
       "name": "Emanuel Cleaver Ii",
       "party": "DEM",
@@ -7642,6 +7514,30 @@
         {
           "name": "JStreetPAC",
           "amount": 1200.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4AZ08108",
+      "name": "Abraham Hamadeh",
+      "party": "REP",
+      "state": "AZ",
+      "office": "H",
+      "district": "08",
+      "total": 16096.81,
+      "recipient_id": "C00853986",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.81
+        },
+        {
+          "name": "To Protect Our Heritage PAC",
+          "amount": 3000.0
+        },
+        {
+          "name": "CityPAC",
+          "amount": 3000.0
         }
       ]
     },
@@ -7730,26 +7626,6 @@
       ]
     },
     {
-      "candidate_id": "H8FL17053",
-      "name": "Greg Steube",
-      "party": "REP",
-      "state": "FL",
-      "office": "H",
-      "district": "17",
-      "total": 15573.27,
-      "recipient_id": "C00671891",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15096.81
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 476.46
-        }
-      ]
-    },
-    {
       "candidate_id": "H6AZ07121",
       "name": "Adelita Grijalva",
       "party": "DEM",
@@ -7808,12 +7684,12 @@
       "state": "NY",
       "office": "H",
       "district": "24",
-      "total": 15376.78,
+      "total": 15372.76,
       "recipient_id": "C00632828",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 10096.81
+          "amount": 10092.79
         },
         {
           "name": "Republican Jewish Coalition PAC",
@@ -7908,12 +7784,12 @@
       "state": "NY",
       "office": "H",
       "district": "16",
-      "total": 15192.03,
+      "total": 15182.03,
       "recipient_id": "C00859041",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15042.03
+          "amount": 15032.03
         },
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
@@ -7938,22 +7814,6 @@
       ]
     },
     {
-      "candidate_id": "H0FL15104",
-      "name": "Scott Mr. Franklin",
-      "party": "REP",
-      "state": "FL",
-      "office": "H",
-      "district": "18",
-      "total": 15096.81,
-      "recipient_id": "C00742247",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15096.81
-        }
-      ]
-    },
-    {
       "candidate_id": "H2TX01112",
       "name": "Nathaniel Quentin Moran",
       "party": "REP",
@@ -7970,22 +7830,6 @@
       ]
     },
     {
-      "candidate_id": "H4MT02098",
-      "name": "Troy Downing",
-      "party": "REP",
-      "state": "MT",
-      "office": "H",
-      "district": "02",
-      "total": 15096.81,
-      "recipient_id": "C00855288",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15096.81
-        }
-      ]
-    },
-    {
       "candidate_id": "H4IN06185",
       "name": "Jefferson Shreve",
       "party": "REP",
@@ -7994,22 +7838,6 @@
       "district": "06",
       "total": 15096.81,
       "recipient_id": "C00870949",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15096.81
-        }
-      ]
-    },
-    {
-      "candidate_id": "H8PA05071",
-      "name": "Glenn Mr. Thompson",
-      "party": "REP",
-      "state": "PA",
-      "office": "H",
-      "district": "15",
-      "total": 15096.81,
-      "recipient_id": "C00444620",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
@@ -8070,54 +7898,6 @@
       ]
     },
     {
-      "candidate_id": "H8MO09146",
-      "name": "Robert Frank Onder Jr",
-      "party": "REP",
-      "state": "MO",
-      "office": "H",
-      "district": "03",
-      "total": 15096.78,
-      "recipient_id": "C00870238",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15096.78
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2SC07280",
-      "name": "Russell Fry",
-      "party": "REP",
-      "state": "SC",
-      "office": "H",
-      "district": "07",
-      "total": 15096.78,
-      "recipient_id": "C00786657",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15096.78
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6LA04138",
-      "name": "James Michael Johnson",
-      "party": "REP",
-      "state": "LA",
-      "office": "H",
-      "district": "04",
-      "total": 15096.78,
-      "recipient_id": "C00608695",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15096.78
-        }
-      ]
-    },
-    {
       "candidate_id": "H8OH12180",
       "name": "William Troy Balderson",
       "party": "REP",
@@ -8134,12 +7914,12 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "April Mcclain Delaney For Congress",
-      "party": "",
+      "candidate_id": "H4MD06340",
+      "name": "April Mcclain Delaney",
+      "party": "DEM",
       "state": "MD",
       "office": "H",
-      "district": "",
+      "district": "06",
       "total": 15048.06,
       "recipient_id": "C00854471",
       "pacs": [
@@ -8156,12 +7936,12 @@
       "state": "NJ",
       "office": "H",
       "district": "01",
-      "total": 15042.03,
+      "total": 15032.03,
       "recipient_id": "C00558320",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15042.03
+          "amount": 15032.03
         }
       ]
     },
@@ -8194,42 +7974,6 @@
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 15030.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "S0TN00169",
-      "name": "Bill Hagerty",
-      "party": "REP",
-      "state": "TN",
-      "office": "S",
-      "district": "00",
-      "total": 15015.01,
-      "recipient_id": "C00718627",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 14596.78
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 418.23
-        }
-      ]
-    },
-    {
-      "candidate_id": "H8CA39174",
-      "name": "Gilbert Cisneros",
-      "party": "DEM",
-      "state": "CA",
-      "office": "H",
-      "district": "31",
-      "total": 15012.03,
-      "recipient_id": "C00850420",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15012.03
         }
       ]
     },
@@ -8363,38 +8107,6 @@
     },
     {
       "candidate_id": "",
-      "name": "Marty Jackley For Congress",
-      "party": "",
-      "state": "SD",
-      "office": "H",
-      "district": "",
-      "total": 15000.0,
-      "recipient_id": "C00909689",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "",
-      "name": "Jace Yarbrough For Congress",
-      "party": "",
-      "state": "TX",
-      "office": "H",
-      "district": "",
-      "total": 15000.0,
-      "recipient_id": "C00930297",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 15000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "",
       "name": "Friends Of Andy Barr Committee",
       "party": "",
       "state": "GA",
@@ -8491,11 +8203,43 @@
     },
     {
       "candidate_id": "",
-      "name": "Brinker Harding For Congress",
+      "name": "Melissa Hernandez For Congress",
       "party": "",
-      "state": "NE",
+      "state": "CA",
       "office": "H",
       "district": "",
+      "total": 15000.0,
+      "recipient_id": "C00932541",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 15000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6VA02198",
+      "name": "Elaine Luria",
+      "party": "DEM",
+      "state": "VA",
+      "office": "H",
+      "district": "02",
+      "total": 15000.0,
+      "recipient_id": "C00926303",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 15000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6NE02208",
+      "name": "Brinker Harding",
+      "party": "REP",
+      "state": "NE",
+      "office": "H",
+      "district": "02",
       "total": 15000.0,
       "recipient_id": "C00909515",
       "pacs": [
@@ -8702,12 +8446,12 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "Melanie For New Mexico",
-      "party": "",
+      "candidate_id": "H2NM01144",
+      "name": "Melanie Stansbury",
+      "party": "DEM",
       "state": "NM",
       "office": "H",
-      "district": "",
+      "district": "01",
       "total": 14256.0,
       "recipient_id": "C00765099",
       "pacs": [
@@ -8754,6 +8498,26 @@
       ]
     },
     {
+      "candidate_id": "S0TN00169",
+      "name": "Bill Hagerty",
+      "party": "REP",
+      "state": "TN",
+      "office": "S",
+      "district": "00",
+      "total": 13515.01,
+      "recipient_id": "C00718627",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 13096.78
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 418.23
+        }
+      ]
+    },
+    {
       "candidate_id": "",
       "name": "In Our Hands",
       "party": "",
@@ -8786,6 +8550,26 @@
       ]
     },
     {
+      "candidate_id": "H2FL14053",
+      "name": "Lois J. Frankel",
+      "party": "DEM",
+      "state": "FL",
+      "office": "H",
+      "district": "23",
+      "total": 13262.03,
+      "recipient_id": "C00494856",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10262.03
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
       "candidate_id": "H0AR01083",
       "name": "Eric Alan Rick Crawford",
       "party": "REP",
@@ -8806,6 +8590,26 @@
       ]
     },
     {
+      "candidate_id": "H4CA27111",
+      "name": "George Whitesides",
+      "party": "DEM",
+      "state": "CA",
+      "office": "H",
+      "district": "27",
+      "total": 12762.06,
+      "recipient_id": "C00834028",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10512.06
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 2250.0
+        }
+      ]
+    },
+    {
       "candidate_id": "H8NY21203",
       "name": "Paul David Tonko",
       "party": "DEM",
@@ -8818,6 +8622,110 @@
         {
           "name": "JStreetPAC",
           "amount": 12750.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0FL26036",
+      "name": "Carlos Gimenez",
+      "party": "REP",
+      "state": "FL",
+      "office": "H",
+      "district": "28",
+      "total": 12617.98,
+      "recipient_id": "C00735985",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.78
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 2521.2
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0LA01087",
+      "name": "Steve Mr Scalise",
+      "party": "REP",
+      "state": "LA",
+      "office": "H",
+      "district": "01",
+      "total": 12256.75,
+      "recipient_id": "C00394957",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.78
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 2159.97
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6TN09068",
+      "name": "Steve I Mr. Cohen",
+      "party": "DEM",
+      "state": "TN",
+      "office": "H",
+      "district": "09",
+      "total": 12000.0,
+      "recipient_id": "C00422980",
+      "pacs": [
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 7500.0
+        },
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        },
+        {
+          "name": "JStreetPAC",
+          "amount": 1500.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0CA08135",
+      "name": "Jay Obernolte",
+      "party": "REP",
+      "state": "CA",
+      "office": "H",
+      "district": "23",
+      "total": 11686.78,
+      "recipient_id": "C00720078",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 11596.78
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 90.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4CO03357",
+      "name": "Jeffrey Hurd",
+      "party": "REP",
+      "state": "CO",
+      "office": "H",
+      "district": "03",
+      "total": 11596.78,
+      "recipient_id": "C00848333",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.78
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 1500.0
         }
       ]
     },
@@ -8922,26 +8830,18 @@
       ]
     },
     {
-      "candidate_id": "H6TN09068",
-      "name": "Steve I Mr. Cohen",
-      "party": "DEM",
-      "state": "TN",
+      "candidate_id": "H8VA06104",
+      "name": "Benjamin Lee Cline",
+      "party": "REP",
+      "state": "VA",
       "office": "H",
-      "district": "09",
-      "total": 11000.0,
-      "recipient_id": "C00422980",
+      "district": "06",
+      "total": 10996.78,
+      "recipient_id": "C00661561",
       "pacs": [
         {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 7500.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
-        },
-        {
-          "name": "JStreetPAC",
-          "amount": 1500.0
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10996.78
         }
       ]
     },
@@ -9034,6 +8934,26 @@
       ]
     },
     {
+      "candidate_id": "H8FL17053",
+      "name": "Greg Steube",
+      "party": "REP",
+      "state": "FL",
+      "office": "H",
+      "district": "17",
+      "total": 10573.27,
+      "recipient_id": "C00671891",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.81
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 476.46
+        }
+      ]
+    },
+    {
       "candidate_id": "",
       "name": "Oregon Blue Victory Fund",
       "party": "",
@@ -9106,6 +9026,26 @@
       ]
     },
     {
+      "candidate_id": "H0KY05015",
+      "name": "Harold Dallas Rogers",
+      "party": "REP",
+      "state": "KY",
+      "office": "H",
+      "district": "05",
+      "total": 10162.0,
+      "recipient_id": "C00116632",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.78
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 65.22
+        }
+      ]
+    },
+    {
       "candidate_id": "H2GA12121",
       "name": "Richard W Allen",
       "party": "REP",
@@ -9122,6 +9062,26 @@
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 54.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4OK06056",
+      "name": "Frank D. Lucas",
+      "party": "REP",
+      "state": "OK",
+      "office": "H",
+      "district": "03",
+      "total": 10111.81,
+      "recipient_id": "C00287912",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.81
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 15.0
         }
       ]
     },
@@ -9146,14 +9106,34 @@
       ]
     },
     {
-      "candidate_id": "H2NC07096",
-      "name": "David Rouzer",
+      "candidate_id": "H4AL06098",
+      "name": "Gary Palmer",
       "party": "REP",
-      "state": "NC",
+      "state": "AL",
       "office": "H",
-      "district": "07",
+      "district": "06",
+      "total": 10111.78,
+      "recipient_id": "C00551374",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.78
+        },
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 15.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0FL15104",
+      "name": "Scott Mr. Franklin",
+      "party": "REP",
+      "state": "FL",
+      "office": "H",
+      "district": "18",
       "total": 10096.81,
-      "recipient_id": "C00501643",
+      "recipient_id": "C00742247",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
@@ -9162,14 +9142,14 @@
       ]
     },
     {
-      "candidate_id": "H8TX05144",
-      "name": "Lance Gooden",
+      "candidate_id": "H4MT02098",
+      "name": "Troy Downing",
       "party": "REP",
-      "state": "TX",
+      "state": "MT",
       "office": "H",
-      "district": "05",
+      "district": "02",
       "total": 10096.81,
-      "recipient_id": "C00662601",
+      "recipient_id": "C00855288",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
@@ -9202,6 +9182,70 @@
       "district": "03",
       "total": 10096.81,
       "recipient_id": "C00838110",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.81
+        }
+      ]
+    },
+    {
+      "candidate_id": "H8PA05071",
+      "name": "Glenn Mr. Thompson",
+      "party": "REP",
+      "state": "PA",
+      "office": "H",
+      "district": "15",
+      "total": 10096.81,
+      "recipient_id": "C00444620",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.81
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6MS01131",
+      "name": "John Trent Kelly",
+      "party": "REP",
+      "state": "MS",
+      "office": "H",
+      "district": "01",
+      "total": 10096.81,
+      "recipient_id": "C00573980",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.81
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2TX33040",
+      "name": "Roger Williams",
+      "party": "REP",
+      "state": "TX",
+      "office": "H",
+      "district": "25",
+      "total": 10096.81,
+      "recipient_id": "C00498121",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.81
+        }
+      ]
+    },
+    {
+      "candidate_id": "H8SC04250",
+      "name": "William R Iv Timmons",
+      "party": "REP",
+      "state": "SC",
+      "office": "H",
+      "district": "04",
+      "total": 10096.81,
+      "recipient_id": "C00668491",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
@@ -9322,6 +9366,102 @@
       ]
     },
     {
+      "candidate_id": "H2OK02315",
+      "name": "Josh Brecheen",
+      "party": "REP",
+      "state": "OK",
+      "office": "H",
+      "district": "02",
+      "total": 10096.78,
+      "recipient_id": "C00812974",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.78
+        }
+      ]
+    },
+    {
+      "candidate_id": "H8MO09146",
+      "name": "Robert Frank Onder Jr",
+      "party": "REP",
+      "state": "MO",
+      "office": "H",
+      "district": "03",
+      "total": 10096.78,
+      "recipient_id": "C00870238",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.78
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2SC07280",
+      "name": "Russell Fry",
+      "party": "REP",
+      "state": "SC",
+      "office": "H",
+      "district": "07",
+      "total": 10096.78,
+      "recipient_id": "C00786657",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.78
+        }
+      ]
+    },
+    {
+      "candidate_id": "H8TN02119",
+      "name": "Tim Burchett",
+      "party": "REP",
+      "state": "TN",
+      "office": "H",
+      "district": "02",
+      "total": 10096.78,
+      "recipient_id": "C00652149",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.78
+        }
+      ]
+    },
+    {
+      "candidate_id": "H8MS03125",
+      "name": "Michael Patrick Guest",
+      "party": "REP",
+      "state": "MS",
+      "office": "H",
+      "district": "03",
+      "total": 10096.78,
+      "recipient_id": "C00665752",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.78
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6LA04138",
+      "name": "James Michael Johnson",
+      "party": "REP",
+      "state": "LA",
+      "office": "H",
+      "district": "04",
+      "total": 10096.78,
+      "recipient_id": "C00608695",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10096.78
+        }
+      ]
+    },
+    {
       "candidate_id": "H0WI05113",
       "name": "Scott Fitzgerald",
       "party": "REP",
@@ -9334,6 +9474,38 @@
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
           "amount": 10096.78
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2NC07096",
+      "name": "David Rouzer",
+      "party": "REP",
+      "state": "NC",
+      "office": "H",
+      "district": "07",
+      "total": 10092.79,
+      "recipient_id": "C00501643",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10092.79
+        }
+      ]
+    },
+    {
+      "candidate_id": "H8TX05144",
+      "name": "Lance Gooden",
+      "party": "REP",
+      "state": "TX",
+      "office": "H",
+      "district": "05",
+      "total": 10092.79,
+      "recipient_id": "C00662601",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10092.79
         }
       ]
     },
@@ -9354,6 +9526,54 @@
       ]
     },
     {
+      "candidate_id": "H8CA39174",
+      "name": "Gilbert Cisneros",
+      "party": "DEM",
+      "state": "CA",
+      "office": "H",
+      "district": "31",
+      "total": 10012.03,
+      "recipient_id": "C00850420",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10012.03
+        }
+      ]
+    },
+    {
+      "candidate_id": "",
+      "name": "Marty Jackley For Congress",
+      "party": "",
+      "state": "SD",
+      "office": "S",
+      "district": "",
+      "total": 10000.0,
+      "recipient_id": "C00909689",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "",
+      "name": "Jace Yarbrough For Congress",
+      "party": "",
+      "state": "TX",
+      "office": "S",
+      "district": "",
+      "total": 10000.0,
+      "recipient_id": "C00930297",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 10000.0
+        }
+      ]
+    },
+    {
       "candidate_id": "",
       "name": "Louisianians For American Security Political Action Committee",
       "party": "",
@@ -9365,38 +9585,6 @@
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 10000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6CA14163",
-      "name": "Melissa Hernandez",
-      "party": "DEM",
-      "state": "CA",
-      "office": "H",
-      "district": "14",
-      "total": 10000.0,
-      "recipient_id": "C00932541",
-      "pacs": [
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 10000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6VA02198",
-      "name": "Elaine Luria",
-      "party": "DEM",
-      "state": "VA",
-      "office": "H",
-      "district": "02",
-      "total": 10000.0,
-      "recipient_id": "C00926303",
-      "pacs": [
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
           "amount": 10000.0
         }
       ]
@@ -9430,22 +9618,6 @@
         {
           "name": "JStreetPAC",
           "amount": 9750.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H0KS01123",
-      "name": "Tracey Robert Mann",
-      "party": "REP",
-      "state": "KS",
-      "office": "H",
-      "district": "01",
-      "total": 9596.78,
-      "recipient_id": "C00460659",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 9596.78
         }
       ]
     },
@@ -9582,42 +9754,6 @@
       ]
     },
     {
-      "candidate_id": "H2OK04055",
-      "name": "Tom Cole",
-      "party": "REP",
-      "state": "OK",
-      "office": "H",
-      "district": "04",
-      "total": 8596.78,
-      "recipient_id": "C00379735",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 8596.78
-        }
-      ]
-    },
-    {
-      "candidate_id": "H8CA34266",
-      "name": "Jimmy Gomez",
-      "party": "DEM",
-      "state": "CA",
-      "office": "H",
-      "district": "34",
-      "total": 8445.56,
-      "recipient_id": "C00629659",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 6445.56
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
-        }
-      ]
-    },
-    {
       "candidate_id": "",
       "name": "Max Miller Victory",
       "party": "",
@@ -9630,6 +9766,26 @@
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 8223.6
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4CA20181",
+      "name": "Vince Fong",
+      "party": "REP",
+      "state": "CA",
+      "office": "H",
+      "district": "20",
+      "total": 8174.78,
+      "recipient_id": "C00859892",
+      "pacs": [
+        {
+          "name": "Republican Jewish Coalition PAC",
+          "amount": 6078.0
+        },
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 2096.78
         }
       ]
     },
@@ -10086,22 +10242,38 @@
       ]
     },
     {
-      "candidate_id": "H4CA20181",
-      "name": "Vince Fong",
-      "party": "REP",
+      "candidate_id": "H8CA34266",
+      "name": "Jimmy Gomez",
+      "party": "DEM",
       "state": "CA",
       "office": "H",
-      "district": "20",
-      "total": 7174.78,
-      "recipient_id": "C00859892",
+      "district": "34",
+      "total": 7301.06,
+      "recipient_id": "C00629659",
       "pacs": [
         {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 6078.0
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 4301.06
         },
         {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H0KS01123",
+      "name": "Tracey Robert Mann",
+      "party": "REP",
+      "state": "KS",
+      "office": "H",
+      "district": "01",
+      "total": 7096.78,
+      "recipient_id": "C00460659",
+      "pacs": [
+        {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 1096.78
+          "amount": 7096.78
         }
       ]
     },
@@ -10270,6 +10442,58 @@
       ]
     },
     {
+      "candidate_id": "H6MN02248",
+      "name": "Matthew David Klein",
+      "party": "DEM",
+      "state": "MN",
+      "office": "H",
+      "district": "02",
+      "total": 6000.0,
+      "recipient_id": "C00904292",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 6000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6MI11191",
+      "name": "Jeremy Moss",
+      "party": "DEM",
+      "state": "MI",
+      "office": "H",
+      "district": "11",
+      "total": 6000.0,
+      "recipient_id": "C00904581",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 6000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6CO08047",
+      "name": "Shannon Kathleen Bird",
+      "party": "DEM",
+      "state": "CO",
+      "office": "H",
+      "district": "08",
+      "total": 6000.0,
+      "recipient_id": "C00905703",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        },
+        {
+          "name": "Joint Action Committee for Political Affairs (JACPAC)",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
       "candidate_id": "",
       "name": "Women Are The Majority Makers",
       "party": "",
@@ -10334,22 +10558,6 @@
       ]
     },
     {
-      "candidate_id": "H8VA06104",
-      "name": "Benjamin Lee Cline",
-      "party": "REP",
-      "state": "VA",
-      "office": "H",
-      "district": "06",
-      "total": 5996.78,
-      "recipient_id": "C00661561",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 5996.78
-        }
-      ]
-    },
-    {
       "candidate_id": "H4TX32089",
       "name": "Julie Johnson",
       "party": "DEM",
@@ -10382,162 +10590,6 @@
       ]
     },
     {
-      "candidate_id": "H0KY05015",
-      "name": "Harold Dallas Rogers",
-      "party": "REP",
-      "state": "KY",
-      "office": "H",
-      "district": "05",
-      "total": 5162.0,
-      "recipient_id": "C00116632",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 5096.78
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 65.22
-        }
-      ]
-    },
-    {
-      "candidate_id": "H4OK06056",
-      "name": "Frank D. Lucas",
-      "party": "REP",
-      "state": "OK",
-      "office": "H",
-      "district": "03",
-      "total": 5111.81,
-      "recipient_id": "C00287912",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 5096.81
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 15.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H4AL06098",
-      "name": "Gary Palmer",
-      "party": "REP",
-      "state": "AL",
-      "office": "H",
-      "district": "06",
-      "total": 5111.78,
-      "recipient_id": "C00551374",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 5096.78
-        },
-        {
-          "name": "Republican Jewish Coalition PAC",
-          "amount": 15.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6MS01131",
-      "name": "John Trent Kelly",
-      "party": "REP",
-      "state": "MS",
-      "office": "H",
-      "district": "01",
-      "total": 5096.81,
-      "recipient_id": "C00573980",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 5096.81
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2TX33040",
-      "name": "Roger Williams",
-      "party": "REP",
-      "state": "TX",
-      "office": "H",
-      "district": "25",
-      "total": 5096.81,
-      "recipient_id": "C00498121",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 5096.81
-        }
-      ]
-    },
-    {
-      "candidate_id": "H8SC04250",
-      "name": "William R Iv Timmons",
-      "party": "REP",
-      "state": "SC",
-      "office": "H",
-      "district": "04",
-      "total": 5096.81,
-      "recipient_id": "C00668491",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 5096.81
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2OK02315",
-      "name": "Josh Brecheen",
-      "party": "REP",
-      "state": "OK",
-      "office": "H",
-      "district": "02",
-      "total": 5096.78,
-      "recipient_id": "C00812974",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 5096.78
-        }
-      ]
-    },
-    {
-      "candidate_id": "H8TN02119",
-      "name": "Tim Burchett",
-      "party": "REP",
-      "state": "TN",
-      "office": "H",
-      "district": "02",
-      "total": 5096.78,
-      "recipient_id": "C00652149",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 5096.78
-        }
-      ]
-    },
-    {
-      "candidate_id": "H8MS03125",
-      "name": "Michael Patrick Guest",
-      "party": "REP",
-      "state": "MS",
-      "office": "H",
-      "district": "03",
-      "total": 5096.78,
-      "recipient_id": "C00665752",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 5096.78
-        }
-      ]
-    },
-    {
       "candidate_id": "H6MI10284",
       "name": "Tim Greimel",
       "party": "DEM",
@@ -10550,26 +10602,6 @@
         {
           "name": "Joint Action Committee for Political Affairs (JACPAC)",
           "amount": 5058.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6CO08047",
-      "name": "Shannon Kathleen Bird",
-      "party": "DEM",
-      "state": "CO",
-      "office": "H",
-      "district": "08",
-      "total": 5000.0,
-      "recipient_id": "C00905703",
-      "pacs": [
-        {
-          "name": "Joint Action Committee for Political Affairs (JACPAC)",
-          "amount": 3000.0
-        },
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
         }
       ]
     },
@@ -10666,38 +10698,6 @@
         {
           "name": "JStreetPAC",
           "amount": 4425.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6MN02248",
-      "name": "Matthew David Klein",
-      "party": "DEM",
-      "state": "MN",
-      "office": "H",
-      "district": "02",
-      "total": 4000.0,
-      "recipient_id": "C00904292",
-      "pacs": [
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 4000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H6MI11191",
-      "name": "Jeremy Moss",
-      "party": "DEM",
-      "state": "MI",
-      "office": "H",
-      "district": "11",
-      "total": 4000.0,
-      "recipient_id": "C00904581",
-      "pacs": [
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 4000.0
         }
       ]
     },
@@ -10914,38 +10914,6 @@
       ]
     },
     {
-      "candidate_id": "H2TX00064",
-      "name": "Keith Alan Self",
-      "party": "REP",
-      "state": "TX",
-      "office": "H",
-      "district": "03",
-      "total": 3096.81,
-      "recipient_id": "C00791293",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 3096.81
-        }
-      ]
-    },
-    {
-      "candidate_id": "H2OH15228",
-      "name": "Mike Carey",
-      "party": "REP",
-      "state": "OH",
-      "office": "H",
-      "district": "15",
-      "total": 3096.78,
-      "recipient_id": "C00779603",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 3096.78
-        }
-      ]
-    },
-    {
       "candidate_id": "S6TX00388",
       "name": "Warren Kenneth Jr. Paxton",
       "party": "REP",
@@ -11090,12 +11058,12 @@
       ]
     },
     {
-      "candidate_id": "H2HI02581",
-      "name": "Jill Naomi Tokuda",
-      "party": "DEM",
+      "candidate_id": "",
+      "name": "Tokuda For Hawaii",
+      "party": "",
       "state": "HI",
       "office": "H",
-      "district": "02",
+      "district": "",
       "total": 3000.0,
       "recipient_id": "C00813758",
       "pacs": [
@@ -11133,6 +11101,54 @@
       "pacs": [
         {
           "name": "JStreetPAC",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H6CA22208",
+      "name": "Jasmeet Bains",
+      "party": "DEM",
+      "state": "CA",
+      "office": "H",
+      "district": "22",
+      "total": 3000.0,
+      "recipient_id": "C00912147",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2MI13204",
+      "name": "Shri Thanedar",
+      "party": "DEM",
+      "state": "MI",
+      "office": "H",
+      "district": "13",
+      "total": 3000.0,
+      "recipient_id": "C00798132",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
+          "amount": 3000.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "H4CA47085",
+      "name": "Dave Min",
+      "party": "DEM",
+      "state": "CA",
+      "office": "H",
+      "district": "47",
+      "total": 3000.0,
+      "recipient_id": "C00831537",
+      "pacs": [
+        {
+          "name": "DMFI PAC (Democratic Majority for Israel)",
           "amount": 3000.0
         }
       ]
@@ -11366,50 +11382,34 @@
       ]
     },
     {
-      "candidate_id": "H6CA22208",
-      "name": "Jasmeet Bains",
-      "party": "DEM",
-      "state": "CA",
+      "candidate_id": "H2TX00064",
+      "name": "Keith Alan Self",
+      "party": "REP",
+      "state": "TX",
       "office": "H",
-      "district": "22",
-      "total": 2000.0,
-      "recipient_id": "C00912147",
+      "district": "03",
+      "total": 2096.81,
+      "recipient_id": "C00791293",
       "pacs": [
         {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 2096.81
         }
       ]
     },
     {
-      "candidate_id": "H2MI13204",
-      "name": "Shri Thanedar",
-      "party": "DEM",
-      "state": "MI",
+      "candidate_id": "H2OH15228",
+      "name": "Mike Carey",
+      "party": "REP",
+      "state": "OH",
       "office": "H",
-      "district": "13",
-      "total": 2000.0,
-      "recipient_id": "C00798132",
+      "district": "15",
+      "total": 2096.78,
+      "recipient_id": "C00779603",
       "pacs": [
         {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
-        }
-      ]
-    },
-    {
-      "candidate_id": "H4CA47085",
-      "name": "Dave Min",
-      "party": "DEM",
-      "state": "CA",
-      "office": "H",
-      "district": "47",
-      "total": 2000.0,
-      "recipient_id": "C00831537",
-      "pacs": [
-        {
-          "name": "DMFI PAC (Democratic Majority for Israel)",
-          "amount": 2000.0
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 2096.78
         }
       ]
     },
@@ -11450,12 +11450,12 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "Tony Gonzales For Congress",
-      "party": "",
+      "candidate_id": "H0TX35015",
+      "name": "Ernest Anthony Tony Ii Gonzales",
+      "party": "REP",
       "state": "TX",
       "office": "H",
-      "district": "",
+      "district": "23",
       "total": 1950.0,
       "recipient_id": "C00706614",
       "pacs": [
@@ -11634,12 +11634,12 @@
       ]
     },
     {
-      "candidate_id": "H6IL07370",
-      "name": "Richard Boykin",
-      "party": "DEM",
+      "candidate_id": "",
+      "name": "Richard Boykin For Congress",
+      "party": "",
       "state": "IL",
       "office": "H",
-      "district": "07",
+      "district": "",
       "total": 1500.0,
       "recipient_id": "C00911388",
       "pacs": [
@@ -11962,22 +11962,6 @@
       ]
     },
     {
-      "candidate_id": "H2FL04211",
-      "name": "Aaron P. Bean",
-      "party": "REP",
-      "state": "FL",
-      "office": "H",
-      "district": "04",
-      "total": 546.78,
-      "recipient_id": "C00816983",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 546.78
-        }
-      ]
-    },
-    {
       "candidate_id": "S6KY00237",
       "name": "Daniel Cameron",
       "party": "REP",
@@ -12058,18 +12042,34 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "George Moraitis For Congress Committee",
-      "party": "",
+      "candidate_id": "H6FL23147",
+      "name": "George R Moraitis",
+      "party": "REP",
       "state": "FL",
       "office": "H",
-      "district": "",
+      "district": "25",
       "total": 421.08,
       "recipient_id": "C00898742",
       "pacs": [
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 421.08
+        }
+      ]
+    },
+    {
+      "candidate_id": "H2FL04211",
+      "name": "Aaron P. Bean",
+      "party": "REP",
+      "state": "FL",
+      "office": "H",
+      "district": "04",
+      "total": 396.78,
+      "recipient_id": "C00816983",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 396.78
         }
       ]
     },
@@ -12182,12 +12182,12 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "Darrell Issa For Congress",
-      "party": "",
+      "candidate_id": "H0CA48024",
+      "name": "Darrell Issa",
+      "party": "REP",
       "state": "CA",
       "office": "H",
-      "district": "",
+      "district": "48",
       "total": 230.46,
       "recipient_id": "C00721332",
       "pacs": [
@@ -12250,22 +12250,6 @@
       ]
     },
     {
-      "candidate_id": "H8NJ03073",
-      "name": "Frank Jr Pallone",
-      "party": "DEM",
-      "state": "NJ",
-      "office": "H",
-      "district": "06",
-      "total": 150.06,
-      "recipient_id": "C00226928",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 150.06
-        }
-      ]
-    },
-    {
       "candidate_id": "H4NC12100",
       "name": "Alma Shealey Adams",
       "party": "DEM",
@@ -12298,12 +12282,12 @@
       ]
     },
     {
-      "candidate_id": "S0CT00177",
-      "name": "Richard Blumenthal",
-      "party": "DEM",
+      "candidate_id": "",
+      "name": "Blumenthal For Senate",
+      "party": "",
       "state": "CT",
-      "office": "S",
-      "district": "00",
+      "office": "H",
+      "district": "",
       "total": 150.0,
       "recipient_id": "C00473587",
       "pacs": [
@@ -12326,6 +12310,22 @@
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 145.08
+        }
+      ]
+    },
+    {
+      "candidate_id": "H8NJ03073",
+      "name": "Frank Jr Pallone",
+      "party": "DEM",
+      "state": "NJ",
+      "office": "H",
+      "district": "06",
+      "total": 140.06,
+      "recipient_id": "C00226928",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 140.06
         }
       ]
     },
@@ -12686,12 +12686,12 @@
       ]
     },
     {
-      "candidate_id": "",
-      "name": "Jeff Crank For Congress",
-      "party": "",
+      "candidate_id": "H6CO05142",
+      "name": "Jeff Crank",
+      "party": "REP",
       "state": "CO",
       "office": "H",
-      "district": "",
+      "district": "05",
       "total": 96.75,
       "recipient_id": "C00865592",
       "pacs": [
@@ -12846,22 +12846,6 @@
       ]
     },
     {
-      "candidate_id": "H8NY25105",
-      "name": "Joseph D Morelle",
-      "party": "DEM",
-      "state": "NY",
-      "office": "H",
-      "district": "25",
-      "total": 42.03,
-      "recipient_id": "C00675108",
-      "pacs": [
-        {
-          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 42.03
-        }
-      ]
-    },
-    {
       "candidate_id": "S2PA00661",
       "name": "Dave Mccormick",
       "party": "REP",
@@ -12874,6 +12858,22 @@
         {
           "name": "Republican Jewish Coalition PAC",
           "amount": 33.12
+        }
+      ]
+    },
+    {
+      "candidate_id": "H8NY25105",
+      "name": "Joseph D Morelle",
+      "party": "DEM",
+      "state": "NY",
+      "office": "H",
+      "district": "25",
+      "total": 32.03,
+      "recipient_id": "C00675108",
+      "pacs": [
+        {
+          "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
+          "amount": 32.03
         }
       ]
     },
@@ -12964,12 +12964,12 @@
       "state": "GA",
       "office": "H",
       "district": "02",
-      "total": 18.06,
+      "total": 16.06,
       "recipient_id": "C00266940",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 18.06
+          "amount": 16.06
         }
       ]
     },
@@ -12980,12 +12980,12 @@
       "state": "HI",
       "office": "H",
       "district": "01",
-      "total": 18.06,
+      "total": 16.06,
       "recipient_id": "C00680918",
       "pacs": [
         {
           "name": "American Israel Public Affairs Cmte (AIPAC PAC)",
-          "amount": 18.06
+          "amount": 16.06
         }
       ]
     },
